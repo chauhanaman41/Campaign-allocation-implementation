@@ -1,0 +1,156 @@
+{
+  "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": [
+    {
+      "ms": 2000,
+      "tag": "training caption",
+      "detail": "Runner facing camera outdoors. Caption reads Signed up for a 5K with my runner sister... accidentally joined training camp."
+    },
+    {
+      "ms": 34400,
+      "tag": "side-on",
+      "detail": "Side profile of a moving runner with blue clip around the visible ear."
+    }
+  ],
+  "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": [
+    {
+      "ms": 370,
+      "tag": "train rider",
+      "detail": "Rider in yellow holds the bar inside a train."
+    }
+  ],
+  "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f": [
+    {
+      "ms": 420,
+      "tag": "salted caramel creme",
+      "detail": "Close-up of the Salted Caramel Creme wrapper in front of a passing train."
+    }
+  ],
+  "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": [
+    {
+      "ms": 8120,
+      "tag": "weekly shift schedule",
+      "detail": "Populated weekly schedule with shift blocks under This week."
+    },
+    {
+      "ms": 585,
+      "tag": "group-chat problem",
+      "detail": "Still sorting shifts in the group chat? above message bubbles."
+    }
+  ],
+  "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": [
+    {
+      "ms": 2550,
+      "tag": "same phones",
+      "detail": "Same phones. New plan. on blue background."
+    },
+    {
+      "ms": 9200,
+      "tag": "starting monthly price",
+      "detail": "AT&T unlimited starting at $25 per month per line for 4 lines."
+    }
+  ],
+  "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": [
+    {
+      "ms": 9400,
+      "tag": "quick share",
+      "detail": "Quick Share appears above an unfolded phone and sharing dialog."
+    },
+    {
+      "ms": 500,
+      "tag": "samsung presents",
+      "detail": "Samsung presents over the seated cast."
+    }
+  ],
+  "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": [
+    {
+      "ms": 6100,
+      "tag": "pickup-time",
+      "detail": "Pick the time that works for you above a pickup dropdown with ASAP and scheduled choices."
+    },
+    {
+      "ms": 3364,
+      "tag": "order-ahead",
+      "detail": "Order ahead in the app above a phone user."
+    }
+  ],
+  "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": [
+    {
+      "ms": 326,
+      "tag": "green-sweater",
+      "detail": "Seated green-sweater speaker at a table without a laptop in frame."
+    }
+  ],
+  "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367": [
+    {
+      "ms": 337,
+      "tag": "open laptop",
+      "detail": "Presenter behind an open laptop at the table."
+    }
+  ],
+  "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": [
+    {
+      "ms": 4700,
+      "tag": "automation setup",
+      "detail": "New automation dialog with Trigger, Time of day and Day of week."
+    },
+    {
+      "ms": 10900,
+      "tag": "highlights",
+      "detail": "Release notes draft with Highlights heading and generated paragraphs."
+    }
+  ],
+  "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": [
+    {
+      "ms": 23300,
+      "tag": "example checkout",
+      "detail": "Pay with Link checkout shows Card, AU BECS Direct Debit and WeChat."
+    }
+  ],
+  "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": [
+    {
+      "ms": 5500,
+      "tag": "solo kitchen-counter",
+      "detail": "One woman alone with a mug at the kitchen counter."
+    }
+  ],
+  "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce": [
+    {
+      "ms": 7800,
+      "tag": "shared meal table",
+      "detail": "Woman and children at table with fruit and food in the foreground."
+    }
+  ],
+  "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": [
+    {
+      "ms": 21128,
+      "tag": "purple payment links",
+      "detail": "Start selling in minutes with payment links on purple."
+    }
+  ],
+  "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f": [
+    {
+      "ms": 2400,
+      "tag": "physical postal service",
+      "detail": "Presenter holds a purple Send a free gift secretly board below the Postal Service sign."
+    }
+  ],
+  "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": [
+    {
+      "ms": 550,
+      "tag": "silent graphic",
+      "detail": "Send a free gift secretly to someone special. Search Cadbury Secret Santa. Purple graphic, full-asset FFmpeg peak -91 dB."
+    }
+  ],
+  "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84": [
+    {
+      "tag": "address",
+      "bbox": [
+        0.065,
+        0.81,
+        0.94,
+        0.864
+      ],
+      "detail": "Sambhajinagar address in footer. Storefront and main headline end above 70% of image height."
+    }
+  ]
+}

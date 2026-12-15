@@ -148,6 +148,7 @@ def main():
     p.add_argument("--recheck-prompt", action="store_true", help="Reinspect records generated under an older prompt_version")
     p.add_argument("--media-type", choices=("all", "video", "image", "text"), default="all")
     p.add_argument("--keys", help="Optional comma-separated list of inspection keys to process")
+    p.add_argument("--force", action="store_true", help="Reinspect selected keys even if cached under this model")
     p.add_argument("--delay", type=float, default=0.0, help="Seconds to wait between live network calls")
     a = p.parse_args()
     model = Gemini(a.model, "code/model_cache", "code/model_usage.jsonl", a.input_rate, a.output_rate, a.budget, thinking_level=a.thinking_level)
@@ -165,7 +166,7 @@ def main():
             continue
         old = entries.get(request["key"], {})
         same_context = old.get("context_sha256") == request["context_sha256"] and old.get("asset_hashes") == request["asset_hashes"]
-        if same_context and (a.keep_existing or old.get("model") == a.model):
+        if not a.force and same_context and (a.keep_existing or old.get("model") == a.model):
             checked = validate(old) if old else {}
             need_retry = (
                 (a.retry_invalid and bool(checked.get("validation_issues")))

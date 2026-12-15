@@ -2,10 +2,11 @@ from collections import defaultdict
 import re
 from contracts import cents, number, money, shown
 from evidence import active_limit
-from metrics import compute, serialized
+from metrics import compute, serialized, secondary_value, projected_account_rate
 from rules import unit_value, request_features, creative_required
 from allocator import solve
-from comparisons import analyze
+from comparisons import analyze, pool_allowed
+from decision import commitment, audit_bound, funnel, creative_pass
 from experiments import proposed
 from creative import CreativeIndex
 from scheduling import schedule
@@ -153,14 +154,14 @@ def plan_case(request, tools, creative=None):
         if ineligible:
             block.append("Ineligible client placement")
         if len(members) > 1:
-            assignment = " ".join(x["assignment_method"] for x in evidence["ab_tests"] if x["delivery_id"] in {m["delivery"]["delivery_id"] for m in members})
-            if not re.search(r"disjoint|mutually exclusive|multiple deliveries|second treatment", assignment, re.I) or re.search(r"cannot clear|cannot.*join|no cross-list|repeat shoppers|unlinked roster", assignment, re.I):
+            assignment = [x for x in evidence["ab_tests"] if x["delivery_id"] in {m["delivery"]["delivery_id"] for m in members}]
+            if not pool_allowed(assignment):
                 block.append("Overlapping or unresolved cohorts")
                 review.append(f"{aid}/{sid}: pooling needs assignment reconciliation")
         q = sum(m["q"] for m in members) if all(m["q"] is not None for m in members) else None
         n = sum(m["n"] for m in members) if all(m["n"] is not None for m in members) else None
         den = sum(m["d"] for m in members) if all(m["d"] is not None for m in members) else None
-        rate = number(n) * 100 / den if n is not None and den else None
+        rate = secondary_value(n,den)
         ok = None if rate is None else (rate <= number(request["secondary_limit_pct"]) if request["secondary_operator"] == "<=" else rate >= number(request["secondary_limit_pct"]))
 
         extra_checks = {}
@@ -199,13 +200,12 @@ def plan_case(request, tools, creative=None):
             if lim["remaining_capacity"] == 0:
                 cap = 0
         bounds = None
-        if ok is None and "fixed 100-checkout cohort" in request["question"]:
-            errors = re.search(r"records (\d+) misroutes", request["question"])
-            if errors and any(m["secondary"] and m["secondary"]["denominator"] == 100 for m in members):
-                e = int(errors[1])
-                upper = e + 2
-                bounds = {"best_case_pct": e, "worst_case_pct": upper, "additional_errors_tolerated": int(number(request["secondary_limit_pct"])) - e}
-                ok = upper <= number(request["secondary_limit_pct"])
+        if ok is None and request["secondary_operator"]=="<=":
+            bounded=audit_bound(request, den)
+            if bounded:
+                bounds,ok=bounded
+        if spend <= 0:
+            block.append("No positive spend for extrapolation")
         if q is None:
             block.append("Qualifying outcome unresolved")
         elif q < features["minimum"]:
@@ -275,7 +275,10 @@ def plan_case(request, tools, creative=None):
             "secondary_ids": [m["secondary"]["report_id"] for m in members if m["secondary"]],
             "delivery_ids": [m["delivery"]["delivery_id"] for m in members],
         })
+    features["commit"] = commitment(request["question"], candidates)
     best, alternatives = solve(candidates, request, features)
+    if not features["fixed"] and not features["bundles"]:
+        features["projected_account_rate_pct"]=shown(projected_account_rate(best))
     allocations = [{"ad_variant_id": c["ad_id"], "scope": {"scope_id": c["scope_id"]}, "allocation_usd": money(x)} for c, x in best]
     balance = cents(request["budget_usd"]) - sum(x for _, x in best)
     comparisons = analyze(evidence, rows)
@@ -292,6 +295,7 @@ def plan_case(request, tools, creative=None):
     if copy_rec:
         creative_records.append(copy_rec)
 
+    creative_notes = creative_pass(best, candidates, ads, [c for c in comparisons if c["status"]=="analyzed"], creative_records)
     tests, notes = proposed(request, balance, best, candidates, evidence, creative_records)
     comparisons.extend(tests)
     review.extend(notes)
@@ -303,6 +307,20 @@ def plan_case(request, tools, creative=None):
     if tests and slots:
         tests[0].update({k: v for k, v in slots[0].items() if k != "feasible"})
         tests[0]["slot_alternatives"] = slots
+        if not slots[0]["feasible"]:
+            slot = slots[0]
+            reasons = []
+            if not slot["fits_budget"]:
+                gap = slot["estimated_cost_usd"] - slot["available_for_test_usd"]
+                reasons.append(f"USD {gap:.2f} funding shortfall")
+            if not slot["fits_inventory"]:
+                reasons.append("insufficient eligible participants")
+            if not slot.get("fits_deadline", True):
+                reasons.append("results unavailable by the deadline")
+            tests[0]["launch_condition"] = (
+                "Do not launch under the signed terms. " + slot["slot"] + " has " +
+                ", ".join(reasons) + ". " + tests[0].get("launch_condition", "")
+            ).strip()
     if any(x["delivery"]["scope_id"] not in scopes for x in rows.values()):
         review.append("Peer/reference benchmark and creative idea require compatibility review.")
     refs = {request["case_id"]: "Request budget, cutoff, metric and specific decision rules."}
@@ -324,7 +342,25 @@ def plan_case(request, tools, creative=None):
         refs[comparison["comparison_id"]] = "Recorded assignment, arms and varied elements."
     for segment in evidence["video_segment_metrics"]:
         refs[segment["segment_report_id"]] = "Served playback interval in original-media milliseconds; engagement is not a qualifying outcome."
-    lines = [f"Fund {c['ad_id']} in {c['region']} with USD {money(x):.2f}." for c, x in best]
+    goal = request["objective"].replace("_"," ")
+    lines = [f"Goal: {goal} for {request['success_event'].replace('_',' ')} with {request['secondary_metric']} {request['secondary_operator']} {request['secondary_limit_pct']}%."]
+    for comparison in comparisons:
+        if comparison.get("status") == "reference_review":
+            lines.append(f"Reference {comparison['reference_delivery_id']} is descriptive only. "
+                         "Rollout eligibility and projected returns use the client's own placement records.")
+    if best and request["objective"]=="cost_per_outcome":
+        lines.append("Use the requested rollout capacity in order of efficiency." if features["commit"] else "Minimize projected cost per qualifying outcome, using the most capacity at that cost.")
+    if features["bundles"]:
+        legs=alternatives[0]["projection"]
+        lines.append(f"Signed forecast: {sum(l['orders'] for l in legs)} orders, {sum(l['uninstalls'] for l in legs)} uninstalls from {sum(l['installs'] for l in legs)} installs.")
+    def placement(c):
+        label = f"{c['ad_id']} in {c['region']}"
+        if any(other["ad_id"] == c["ad_id"] and other["region"] == c["region"]
+               and other["scope_id"] != c["scope_id"] for other in candidates):
+            label += f" ({c['scope_id']})"
+        return label
+
+    lines += [f"Fund {placement(c)} with USD {money(x):.2f}." for c, x in best]
     for c, _ in best:
         if c["q"] and c["spend"]:
             lines.append(f"{c['ad_id']} records {c['q']} qualifying outcomes on USD {shown(c['spend'])} historical spend (USD {shown(c['spend']/c['q'])} per outcome).")
@@ -339,10 +375,16 @@ def plan_case(request, tools, creative=None):
         lines.append(f"The allocation model projects {alternatives[0]['objective']} {label}; this forecast assumes the stated historical yield or signed booking forecast.")
     for c in candidates:
         if c["blocks"]:
-            lines.append(f"Hold {c['ad_id']} in {c['region']}: " + ", ".join(c["blocks"]) + ".")
+            lines.append(f"Hold {placement(c)}: " + ", ".join(c["blocks"]) + ".")
     lines.append(f"USD {money(balance):.2f} remains unallocated after rollout.")
     if balance:
-        lines.append("Reconsider when the cited pending evidence or booking restrictions are resolved.")
+        unused = [c for c in candidates if not c["blocks"] and not any(c is b for b,_ in best)]
+        if unused and best and not features["commit"] and request["objective"]=="cost_per_outcome":
+            lines.append("Reconsider the remaining capacity if another eligible placement matches the funded cost per outcome.")
+        elif features["fixed"] or features["bundles"]:
+            lines.append("Reconsider if a new signed booking fits the balance and the same limits.")
+        else:
+            lines.append("Reconsider when evidence settles or current capacity or clearance changes.")
     row = {
         "case_id": request["case_id"],
         "allocations_json": allocations,
@@ -353,6 +395,14 @@ def plan_case(request, tools, creative=None):
         "evidence_refs_json": [{"source_id": key, "detail": value} for key, value in refs.items()],
         "rationale": " ".join(lines),
     }
+    for c,metric in zip(candidates,row["decision_metrics_json"]):
+        metric["funnel"] = [funnel(rows[did], evidence, refs) for did in c["delivery_ids"]]
+        if c["rate"] is not None:
+            margin = number(request["secondary_limit_pct"])-c["rate"]
+            metric["secondary"]["margin_pp"] = shown(margin if request["secondary_operator"]=="<=" else -margin)
+        if features["bundles"]:
+            metric["signed_projection"]=next((l for l in legs if (l["ad_id"],l["scope_id"])==(c["ad_id"],c["scope_id"])),None)
+    row["evidence_refs_json"]=[{"source_id":key,"detail":value} for key,value in refs.items()]
     if features["fixed"]:
         for candidate, metric in zip(candidates, row["decision_metrics_json"]):
             if candidate["q"] is not None and candidate["spend"] > 0:
@@ -375,9 +425,9 @@ def plan_case(request, tools, creative=None):
         "evidence": evidence,
         "candidates": candidates,
         "alternatives": alternatives,
+        "creative_pass": creative_notes,
         "review": sorted(set(review)),
         "inspection_requests": inspections,
         "inspection_evidence": inspection_evidence,
         "features": features,
     }
-

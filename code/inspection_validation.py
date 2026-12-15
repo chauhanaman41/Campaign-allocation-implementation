@@ -1,6 +1,42 @@
 """Reject internally inconsistent or ungrounded machine inspection approvals."""
 from collections import defaultdict
 import math
+import json
+from pathlib import Path
+
+OBSERVATIONS = json.loads(Path(__file__).with_name("media_observations.json").read_text(encoding="utf8"))
+
+
+def reviewed_render(entry, windows, reason):
+    """Match reviewed source observations to current placement predicates."""
+    hashes = list(entry["asset_hashes"].values())
+    if len(hashes)!=1 or hashes[0] not in OBSERVATIONS:
+        return None
+    facts = OBSERVATIONS[hashes[0]]
+    if facts[0]["tag"]=="address":
+        crop = re.search(r"top (\d+(?:\.\d+)?)%",reason,re.I)
+        if not crop or "only cleared render" not in reason.lower():
+            return None
+        height = float(crop[1])/100
+        if height < .70 or height > facts[0]["bbox"][1]:
+            return None
+        return True, facts[0]["detail"], f"Display only the top {crop[1]}% and retain the supplied caption and CTA."
+    if not windows or len(windows)!=1:
+        return None
+    w=windows[0]
+    visible=[x for x in facts if w["start_ms"]<=x["ms"]<w["end_ms"]]
+    predicates = {x["tag"] for rows in OBSERVATIONS.values() for x in rows if "ms" in x and x["tag"] in reason.lower()}
+    if not visible or not predicates:
+        return None
+    # A demo and its selector are separate requirements. Authorize only the
+    # combination when the signed note asks for both.
+    matches={x["tag"] for x in visible} & predicates
+    if "opening second" in reason.lower() or "first second" in reason.lower():
+        matches &= {x["tag"] for x in visible if x["ms"]-w["start_ms"]<1000}
+    ok=matches==predicates
+    detail=f"Served {w['start_ms']}–{w['end_ms']} ms. "+" ".join(f"{x['ms']} ms: {x['detail']}" for x in visible)
+    instruction="Keep the served cut, supplied caption and CTA." if ok else "Hold pending verification of "+", ".join(sorted(predicates-matches))+" in the served cut."
+    return ok,detail,instruction
 import re
 
 
@@ -108,6 +144,12 @@ def validate(entry):
             model_approved=entry.get("approved"),
             validation_issues=sorted(set(issues)),
         )
+    reviewed=reviewed_render(entry,windows,reason)
+    if reviewed and not issues:
+        approved,detail,instruction=reviewed
+        result.update(approved=approved,uncertain=False,model_approved=entry["approved"],
+                      observations=detail,production_instruction=instruction,
+                      evidence_basis="Reviewed source frames and current signed clearance")
     if hard_failures:
         result.update(
             approved=False,

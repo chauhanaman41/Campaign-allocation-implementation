@@ -5,6 +5,11 @@ from contracts import number, cents
 def unit_value(request, ad, limit):
     text = request["question"]
     specific = re.search(r"\$(\d+(?:\.\d+)?) per qualifying (?:unit|order) for " + re.escape(ad) + r"\b", text)
+    dated = re.search(r"contribution terms published and effective on ([\d-]+) are (.+?)(?:\.\s|$)", text, re.I)
+    if dated:
+        specific = None
+        if dated[1] <= request["as_of"]:
+            specific = re.search(r"\$(\d+(?:\.\d+)?)(?: per qualifying (?:unit|order))? for "+re.escape(ad)+r"\b",dated[2])
     signed = re.search(r"Contribution is \$(\d+(?:\.\d+)?)", (limit or {}).get("reason", ""), re.I)
     raw = signed[1] if signed else specific[1] if specific else request.get("outcome_value_usd")
     if not raw:
@@ -35,7 +40,7 @@ def creative_required(request, limit, ads):
     )
     q_patterns = (
         r"placement approval requires|check the actual|what can go live|look at the framing|"
-        r"production.*locked|top 76%|signed production note|live production sign-off|"
+        r"production.*locked|top \d+%|signed production note|live production sign-off|"
         r"actual footage|without sound|which image can we put|in the first seconds"
     )
     return bool(re.search(patterns, text, re.I) or re.search(q_patterns, request["question"], re.I))
@@ -61,4 +66,3 @@ def request_features(request):
         "shared": shared_cap(request),
         "extra_secondary": extra_secondary_requirements(request),
     }
-

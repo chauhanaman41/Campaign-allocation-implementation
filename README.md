@@ -1,6 +1,14 @@
-# HackerRank Orchestrate - December 2026
+# Campaign-allocation-implementation
 
-## Are the Campaigns Working?
+AI-powered campaign budget allocation and multimodal marketing evaluation system that uses evidence retrieval, constraint-aware optimization, funnel analysis, creative inspection, experiment planning, and independent validation to generate reproducible campaign recommendations.
+
+See [`code/README.md`](./code/README.md) for the runnable architecture, offline benchmarks, evaluation reports, and reproduction instructions.
+
+---
+
+## HackerRank Orchestrate - December 2026
+
+### Are the Campaigns Working?
 
 Build an agent that tells a marketing agency where to spend its clients’ remaining campaign budgets.
 

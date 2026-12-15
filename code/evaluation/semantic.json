@@ -1,0 +1,3002 @@
+{
+  "case_100": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "a2e6525f31cfc128aac82bfb2ea9795b7e5f534ff7bd9f43f6556ac082ea2d95",
+    "reason": "The rationale correctly identifies ad_127 and ad_128 as the eligible ads for funding in their respective markets and confirms the budget allocation.",
+    "status": "PASS"
+  },
+  "case_101": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "9f1ce3ad269a84456a6d8820e7b8b27c04b8fb807956d4009a12a00b9a24cd05",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_102) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_102": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "cade4601529f91ae400b285da9e370066b76013c1500f0d897a2eee216121e31",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_103": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "30884fcf26e60520cf14e4ce7a934ea4b0616941c0f180d361efcc57b7daec7c",
+    "reason": "The rationale correctly identifies ad_55 as the compliant creative and allocates the budget within the approved limits.",
+    "status": "PASS"
+  },
+  "case_106": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "49ae1c0e6bedc3cc2fef099e2b15bd5e3dffd76cc5cad673ad5365ea9312cfcd",
+    "reason": "Appropriately treats reference delivery as descriptive and funds eligible client placement within budget.",
+    "status": "PASS"
+  },
+  "case_107": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "1771ecac4c3ac164f33bc399124fe2907f6942b90be714f90b0d36952f3e3c29",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_156) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_109": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "6200c04ccc8648f1a2bfb467894d2e7c9fe1d4869c6d41e0f78c8ad2a22747da",
+    "reason": "The rationale correctly identifies the only eligible ad with confirmed outcomes and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_111": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "32dfc205378ff15682749f72b9e8cda9b9bb4356ea9a48c20d2a7eecc1a3eded",
+    "reason": "The rationale correctly identifies ad_140 as the most efficient eligible creative meeting the secondary metric limit of 12% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_112": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "f292a84d4d55e5b8bf46d07cd6cd9cb60634dd98231dfaacb13e9485c5afd507",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_113": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "2682ee53f472f1930cfaf4f5d3afaf1bbd50d6994ffdf6a76259ac38cc564a46",
+    "reason": "The rationale correctly allocates budget to the most efficient eligible placements and identifies the secondary metric failure for ad_61 in US Eastern.",
+    "status": "PASS"
+  },
+  "case_114": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "d802b37512ca5e08ee96242a01d683a02a9e3b6c532ebf0d2ae2ee08c8210558",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_115": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "13f132b222235676b31567540e4feb836a2f6e37b911c07ccdb0fd424fba7c6a",
+    "reason": "The rationale correctly identifies the efficient creative (ad_09) and allocates the budget to the eligible Twin Cities scope.",
+    "status": "PASS"
+  },
+  "case_116": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "097b443bfc74ee858d99b29e867341a2f13e7c76c75d4ce06d72353f2c095f37",
+    "reason": "The rationale correctly identifies the most efficient eligible placement and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_117": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "2679455282f64a84c6f4dd33bcbd6f60b8ccee4f3fda619e780379ae168e2083",
+    "reason": "Gift claim rules, eligibility scopes, and rejection rate limits are properly met.",
+    "status": "PASS"
+  },
+  "case_118": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "fefa36ab64563d133ee80560c30692fd35a3fbb03a5633c88e5946265bf8020b",
+    "reason": "The rationale correctly identifies the unresolved qualifying outcome for ad_37 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_119": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "277c8ae4cb0bc223cf39caaa4a9790c09a94e94b3b38887bb5df3731868b96dd",
+    "reason": "The rationale correctly identifies ad_55 as the only option with confirmed outcomes and allocates the budget accordingly.",
+    "status": "PASS"
+  },
+  "case_121": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "ec1f98112e447551ef5b01212d4e3c1ba114ae50a8f98ceaa508092f1a7e6d1c",
+    "reason": "The decision correctly allocates the budget to the most efficient ad variants (ad_92 and ad_93) while respecting the secondary metric limits.",
+    "status": "PASS"
+  },
+  "case_122": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "fb4458ee6ba87237740ab0dec6f6dec59f5edb12e430f45c6b8c6f8c4a3bbb7e",
+    "reason": "Allocations respect efficiency, eligibility caps, and secondary failure limit constraints.",
+    "status": "PASS"
+  },
+  "case_123": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "e241309ac7596e855a03684cf42c1a431220a877906ae2d825e7c6d109eb8561",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_176) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_124": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "43e57c3ad4303fc2559c6f712e7617eafd81d68ed4423423d0cb062ba195dd5c",
+    "reason": "The rationale correctly identifies the qualifying outcome status and adheres to the decision rule to hold ad_113 due to zero confirmed outcomes.",
+    "status": "PASS"
+  },
+  "case_126": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "1dc7e083e72d4b02c21d4a1cd5bc5c60c3c276b9feb8113ad9dbc6840f7d3304",
+    "reason": "The rationale correctly identifies the approved creative and adheres to the decision rule based on placement results and current limits.",
+    "status": "PASS"
+  },
+  "case_127": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "2fd5b685acda2f2e966b38a7253de571fc23e340dab27e93ec4b01d990f396c9",
+    "reason": "Correctly evaluates trial arms, respects creative clearance restrictions, and selects the compliant unpriced creative.",
+    "status": "PASS"
+  },
+  "case_128": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "e34c40c9727a5639da7fd038db8a6aa7718cf312b632340de085b5e728555334",
+    "reason": "The rationale correctly identifies that the secondary metric for the treatment (ad_145) is unresolved and retains the control (ad_09) in the rollout.",
+    "status": "PASS"
+  },
+  "case_129": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "2660eac339530f09f4651c68d49bd2a542666ee93cfb1b8528d2f31d64c0b6c4",
+    "reason": "The rationale correctly identifies that ad_24 has unresolved outcomes and ad_25 is the only eligible option for the current budget.",
+    "status": "PASS"
+  },
+  "case_131": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "ee512979f26e53d8f3d44d054e38fcf6db69833b2eeb0c9cc0f0debd6b8d849b",
+    "reason": "Peer recommendations, reference review status, and allocation constraints match campaign targets.",
+    "status": "PASS"
+  },
+  "case_132": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "a971a93e5850572cfa294db75d3808e81b297035d75f40bc5f48e97924aa6d3d",
+    "reason": "Goal met. Ad_09 is eligible and meets placement requirements. Ad_11 failed creative clearance. Ad_145 is ineligible.",
+    "status": "PASS"
+  },
+  "case_133": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "919916dae238f373c91e6b725362a23d15d6971312c798c2fb30d5aeadbb5052",
+    "reason": "Allocates within eligible scope_1130 for cost per outcome achieving valid primary metrics and secondary no-show rates below the limit.",
+    "status": "PASS"
+  },
+  "case_134": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "aab3c16a3d50d097199cbc4e90872c255af4339e9feca7e0bd886d389c8d9829",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_135": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "a63f1d112b136730bd973d490a915a2c0aa885fc5de309ab28243a64051e67f6",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_61) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_138": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "1f776c0a49c210cac999daaa81b9f2f633326fd1b6a35d36b8b0c06810822d7d",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_139": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "e933d757263a1c7096184150101424d66a7fc585376078119f6646667adc6fdc",
+    "reason": "The rationale correctly identifies the only eligible ad variant (ad_42) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_140": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "1f5db1a8f3d872179346cc2b01ff148909a1ae24463d4f815d341516cf15242e",
+    "reason": "Ad_113 in Northeast funded per efficiency; reference delivery is descriptive and does not support rollout.",
+    "status": "PASS"
+  },
+  "case_141": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "9dc54071602eaee32e7fcdb865993bb4c705bc7e991864029b416101f845be95",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_101) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_142": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "3668c0eb117a53f9cb79716ac0b61b2b3cd3f7838918c97b086e9d7bdec7f457",
+    "reason": "Treats reference delivery as descriptive and allocates correctly within eligible scope.",
+    "status": "PASS"
+  },
+  "case_143": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "42197ce05c94d313e116d82bed3dc1374d8d67c3a2c563e6440966a50240d397",
+    "reason": "The rationale correctly identifies the rollout capacity and adheres to the decision rule based on efficiency.",
+    "status": "PASS"
+  },
+  "case_145": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "75615d7dcfe3bd3911336819a73cdc2c5920421e7924a2ff609c630c1b4ba7cf",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_92) based on net value and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_147": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "38ca686a37c964e5dbe2c8c75117b9f883640f1ae004933e6301eaa1ddb20743",
+    "reason": "Ad_55 is the most efficient eligible creative in the Northeast that meets the secondary metric limit of 20%.",
+    "status": "PASS"
+  },
+  "case_148": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "cad72989a7d63baf4abc5f768e390cf12f89c019d178bea6901e83f807ae272c",
+    "reason": "The decision correctly identifies the eligible market and allocates the budget to the efficient variant while holding the ineligible one.",
+    "status": "PASS"
+  },
+  "case_149": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "0010d9bcefbf2dc445f84fbef23c8808c04f7f5d5be021a74e5dfe16e9816879",
+    "reason": "The allocation correctly identifies the most efficient ad variant (ad_131) and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_150": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "e6dc1d0a6a585294f8e81e5e019729baacaca3b68897e1f43263971f869af3c6",
+    "reason": "The rationale correctly identifies the most efficient variants and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_151": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "56feed8fd7313bb74c14b382542ab0e327a0c848e6ac5b14fab58269f7e3a1c9",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_152": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "714f6f6c71a80a6483c7d2d8befed0b2dc127afadda0d22ee65bd913b061418f",
+    "reason": "Correctly rejects incompatible reference delivery and bases spend decisions on verified client placement records.",
+    "status": "PASS"
+  },
+  "case_153": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "2aec0eecb2da9fc764561b99f0b20779d02971b329c12d35bcdf1f37ce85f02a",
+    "reason": "Allocates rollout across eligible scopes within caps and correctly finds test slot exceeds remaining budget.",
+    "status": "PASS"
+  },
+  "case_155": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "14379c82e7e95934d09ad0a6279e39caebfd6cabd61948ed7a9ff41d36730856",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_156": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "f80b693a9238b9a1ac98d6c7f3c7534c859c11173f80b308107afbd08aa24c9e",
+    "reason": "Goal met. Ad_09 and Ad_11 are eligible and within secondary metric limits. Allocation respects budget and capacity.",
+    "status": "PASS"
+  },
+  "case_157": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "f56d9220c2208fe23c31173a68c9682a1f4ecdb31c7ebf0c92b7c617ac30fc50",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_158": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "503dc99924218741a487a4328377d7b18a1181dca357f326274eb1de04e71bdc",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_160": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "c589c4edef8abb70442882abff1fd303ddf0e58ce7a98263c508332996c69c28",
+    "reason": "Reference data properly categorized as descriptive; primary and secondary metrics correctly evaluated.",
+    "status": "PASS"
+  },
+  "case_161": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "5d71739ab1b41b26a714506a9deb199183db7c9650aa18de52def492108d0c58",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_92) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_162": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "f523d70283773e978df16fa295c86c4702a0919d80050c25abb26ffd52622c7e",
+    "reason": "Accurately selected the approved ad variant meeting creative clearance rules and excluded unapproved variants.",
+    "status": "PASS"
+  },
+  "case_164": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "61a7baeb869321bcaaa1f4b8cf44a0e2b2014a781f8af8958cfabe209b4e58c7",
+    "reason": "The rationale correctly identifies the ineligible Toronto scope and allocates the remaining budget to the efficient New York City ad_01.",
+    "status": "PASS"
+  },
+  "case_165": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "16005fc87ae0d3a58b282849755122e070a382406d4420888840a4cdfa395281",
+    "reason": "The allocation is consistent with the budget and efficiency goals, and the proposed test is appropriately scoped.",
+    "status": "PASS"
+  },
+  "case_166": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "9ab976b4719ad747e3a5aaed28ae26dd87173dbe144220adb1190d043710fdcb",
+    "reason": "The rationale correctly identifies the rollout impact and adheres to the decision rule based on placement results.",
+    "status": "PASS"
+  },
+  "case_168": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "709d574e0e4b924e1a342f675df278818b6c2aa7e19c0c5df8b2973a6431a40d",
+    "reason": "Appropriately notes a settled count of zero for ad_28, triggers the conditional follow-up test recommendation, and allocates to ad_29.",
+    "status": "PASS"
+  },
+  "case_169": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "7e2864bef060f271446d5122b5cf3a11f4e4e955f4a3dc32921b569231ab2641",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_170": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "0dce33e6e4f7e29a99770e4d746262a041fa29ad7bda20e9a4822829dd6ec352",
+    "reason": "Ad_107 in US Eastern meets eligibility and secondary limit; reference data is correctly treated as descriptive.",
+    "status": "PASS"
+  },
+  "case_171": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "a65944b4d5e8b2a373706bd3d5f1a8b7af3b4ce1839e359e382f38aa0308dc6a",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_172": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "192956952733af6c028df4d341d750936175200f26260ad70eea930221203209",
+    "reason": "Properly allocated budget to the valid active scope and held scopes with zero confirmed qualifying outcomes.",
+    "status": "PASS"
+  },
+  "case_173": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "2593207a2e886dd5317c7767be0a6eb7a3a6ea5d3cce31547f07404493d34e5f",
+    "reason": "The allocation properly funds eligible ad_68 in scope_736 adhering to cost and cancellation rate limits.",
+    "status": "PASS"
+  },
+  "case_175": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "37462eb179f97bdd3de69d06ab84df746a147862ae75597e34904d0af7872535",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_176": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "92f93e520d5819d185f3d2d355f89da174b828e681a11bb5fc5666fc59e18259",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_177": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "295ccfd3e81a2dc0e000d9ac03f916157bc779b6b5a9f5484cb17d58abf5037b",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_178": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "490bed5814f8d1295969f69c51f028505b9757b766f4f3ec56a8f9103b67a534",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_179": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "ca4aa3b95bf867c0b3da94b5fd0a8ac2fb05f09c62f612b22dabdbb32fbba29b",
+    "reason": "Goal met. Ad_09 is eligible and within secondary metric limits. Ad_09 in Chicago is ineligible.",
+    "status": "PASS"
+  },
+  "case_180": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "d11903bf83cb467cec71c83c65b7fea0e6302f32a7cd241f4f56308ac490f27b",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_182": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "d09b81fb2c1108f634e71914601bf989626a8427eaf771461d9721081bfa7dec",
+    "reason": "The proposed test fits within the available budget, and the rollout allocations correctly prioritize efficient, compliant placements.",
+    "status": "PASS"
+  },
+  "case_183": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "463d0da4ab0f0587ce31fd42b708dce3dd8de18f1b5a83a39dc1a47ec3cf9006",
+    "reason": "Allocates to eligible scope_749 targeting net contribution with confirmed outcomes and valid secondary delivery rates below threshold.",
+    "status": "PASS"
+  },
+  "case_184": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "5e5fa18bbb597d8fb56f2e8dd95d651071f5bbef364f6f5a6adf010cddbd8a09",
+    "reason": "Correctly evaluated the complete delivered treatments and assigned rollout based on verified performance.",
+    "status": "PASS"
+  },
+  "case_188": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "3af0ef734557fdf7b54195604e800db5af8c3920e25f0f3e3ac31b400fc01604",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_189": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "1a6f20dabcc48b804be4ba3542d1420862a577d4f465d8105e95d678d5a0ac7e",
+    "reason": "The rationale correctly identifies ad_139 as the most efficient eligible creative meeting the secondary metric limit of 82% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_190": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "26d5fe56c78da5d7f324df5c38da09de7721b7fa21bf9769815e9106be0b1427",
+    "reason": "Reference extract correctly reviewed as descriptive and rollout restricted to eligible scope.",
+    "status": "PASS"
+  },
+  "case_191": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "4387c9930477eec075d2fbae27c5d841d09368f0153bfcfa00018b89624623f5",
+    "reason": "The allocation correctly identifies the budget constraint and the need to fund the efficient Florida placement while holding the California placement due to lack of capacity.",
+    "status": "PASS"
+  },
+  "case_192": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "627ab4175755e95de8a32b85a15c11a118621c9af0c73ed114d8be68a5057113",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated due to concurrent changes in served intervals, and it appropriately retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_193": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "48c0a21154d9d5514a514ce5c2e7bd079a2d82d559e46d810a3f739780cee786",
+    "reason": "Proper recognition of reference delivery limitations and correct placement allocation.",
+    "status": "PASS"
+  },
+  "case_195": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "5cc3769780f0948e05a213b32365b8cfbab4006a581f92bfbedd2c02076e15b7",
+    "reason": "Properly accounts for spend clearance limits and evaluates proposed creative test.",
+    "status": "PASS"
+  },
+  "case_196": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "fdbaada172d046cbe44a1983d33163cd41391efa4de0f87d579fa8f03f8a6fa9",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_197": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "be09296aae0ff5e85ee9992711aa42a9952380388fe7c537ffcd4cd3204d3bc1",
+    "reason": "Accurately calculated projected outcomes using the signed booking quote and secondary eligibility rates.",
+    "status": "PASS"
+  },
+  "case_198": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "3cc29f7da1c7ec75aaf3a9a90f294a1f6e8a3faa60b4cfbadcf7dd0ca4f5665c",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_199": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "0a068b3b8dce205a4bcd05435ffae2b1e81d9fef1a62c14e6303b7643537a27a",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_200": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "b3e15899f75f3f53a73eebdb1e246390e982af8fd71a31337429960062a6c407",
+    "reason": "The rationale correctly identifies the secondary metric issue for the treatment arm and adheres to the primary metric and substitution rate constraints for the rollout.",
+    "status": "PASS"
+  },
+  "case_201": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "c961e66fce874806e0340d8b5e9ae95e83d9dfb82014691aec12c40a58dfb539",
+    "reason": "The rationale correctly identifies the most efficient ad variants (ad_41 in CA, ad_42 in TX) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_202": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "875eb072d0838cd307405d8499d2ea6f0890f353aaeb4e5def7dd779e46c49f9",
+    "reason": "Goal met. Ad_09 is eligible and within secondary metric limits. Ad_09 in Monterrey is ineligible.",
+    "status": "PASS"
+  },
+  "case_205": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "d1edf8f28443e2b0175f664b8fd39ba017e519fb5e806ce078252605b1991504",
+    "reason": "The allocation follows the efficiency of the approved ads and correctly holds the ad that failed the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_207": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "ae79b1a534282e436a3807d732078a856eaf66609e0ee52a7ee9d3b36047007e",
+    "reason": "The allocation is consistent with the provided budget and efficiency metrics, and the test proposal addresses the client's creative question.",
+    "status": "PASS"
+  },
+  "case_208": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "5b931d3ff27897c2fc4352e819d2f19c63a066d1f3bcdce6416523a2cf04f574",
+    "reason": "Allocates eligible budget to ad_28 in Dallas-Fort Worth based on lowest cost per outcome and verified secondary rate meeting the required threshold.",
+    "status": "PASS"
+  },
+  "case_209": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "b6bec6a8032dfab39d0a754dad323faaf0b7992191f0a213053eaecfb87dc118",
+    "reason": "Ad_55 is the only Northeast ad meeting the secondary metric requirement of >= 80% target company share.",
+    "status": "PASS"
+  },
+  "case_210": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "f815d09e3d8a09d1c9cad8be585b2c53afcdb268437c1d3fa56ddc48313687d3",
+    "reason": "The rationale correctly identifies the pending status of the primary metric for ad_135 and allocates budget to the only viable option (ad_136).",
+    "status": "PASS"
+  },
+  "case_211": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "0391bb1f18deea00192eea5ebefddb3f05194b2fa987f4182993920af304cc1e",
+    "reason": "Selects eligible scope_770 meeting net contribution goals and keeping secondary late gift delivery rates under the maximum limit.",
+    "status": "PASS"
+  },
+  "case_212": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "af87f39f72e3ae8cfe7df6860244b2fa925d0d60675da82bef5bac233ce70714",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_213": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "91e294223cabc081579bf246a483a6e66f4d335bf6ba3956b47e4f18f4818214",
+    "reason": "Follows campaign criteria by funding eligible scope_774 with efficient delivery achieving valid primary and secondary rates.",
+    "status": "PASS"
+  },
+  "case_214": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "0f86630ff14f2c55bacc28ab628b58b4380bcf04a7042b583b9cfdef2820da41",
+    "reason": "Allocation correctly prioritizes eligible regional placement within budget and meets all constraints.",
+    "status": "PASS"
+  },
+  "case_215": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "63a7735e2f467901d227ac5c87ae1d8d566b4148256aeaf0cd761cecc971402e",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_216": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "b1e2c9ff9e480977b0db274e29052054d3f381ee1421b0f3dc7c9def91dfe4ed",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_195) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_217": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "ae99a2d8f10586122b33c1f26eb86be935c1d8773b6c9c2d7c696b8ba32af0b2",
+    "reason": "Reference delivery correctly evaluated as descriptive and non-authorizing for rollout spend.",
+    "status": "PASS"
+  },
+  "case_218": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "f7725fa29696015f6abe155cc8373ed61f4270f7739cb136237a53f42acd3e9c",
+    "reason": "The rationale correctly identifies the most efficient eligible placement and adheres to the substitution rate limit.",
+    "status": "PASS"
+  },
+  "case_219": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "3ca1f734a9348a61b3707520088dd335ff2f0357156cd428716329a94347fdac",
+    "reason": "Attribution windows, uninstall rate limits, and trial comparisons align with brief and delivery reports.",
+    "status": "PASS"
+  },
+  "case_221": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "ab0d3e883d1c593d0cb7b671d6dbe85e03d539a1e04f4fbe16f57477ccb95cad",
+    "reason": "The rationale correctly allocates the remaining budget based on efficiency and meets the secondary metric limit of 12%.",
+    "status": "PASS"
+  },
+  "case_222": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "e03eb4644e5d986d7174f521400c1c7862e02e7a4d71963a206491b72ccf2d61",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_224": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "e10c55bd958f892cb5cfd9af9f2b72ed342ccdcf8939b2e87ef450de8403e8d0",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_225": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "0f6c956d6a3dd8050dba8ba57038883cd9b97e2cd69eec5fb36e8579183b7d78",
+    "reason": "The decision correctly prioritizes the proven ad variant and respects the budget and secondary metric limits.",
+    "status": "PASS"
+  },
+  "case_226": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "6a92f18f775ddc3f9aedff7f786400b79f0bb2c8a2e9cd740a23621c6a88eba2",
+    "reason": "Correctly funded the eligible variant meeting all constraints and held variants exceeding the dealer no-show limit.",
+    "status": "PASS"
+  },
+  "case_227": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "81b042137b79aaf2cc543cb2d45aa7e477d4992979347357e1547971d9ab3a91",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_228": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "3ae47a01eb7244e92823bc9a97ad3a2147a76e1e368d49b0631dba4ecdf564d0",
+    "reason": "The rationale correctly identifies the approved creative and adheres to the decision rule based on placement results.",
+    "status": "PASS"
+  },
+  "case_229": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "15cd3e68efaa50fb3d42a721020ba40d0a0b985b1b25e31bbd8db824e3a60972",
+    "reason": "Allocations, eligibility filters, and metric calculations strictly adhere to campaign instructions.",
+    "status": "PASS"
+  },
+  "case_231": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "2f08655f136ecd9bb5623397c5ed93b26f25d0f11ea9112874b9484c356f884e",
+    "reason": "The rationale correctly identifies that ad_24 fails the secondary metric and ad_25 is the only compliant option for the current budget.",
+    "status": "PASS"
+  },
+  "case_232": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "6140ad31b0c188e7a54137a943c7d9613c4bc701dbb483185c5139cd5509f359",
+    "reason": "Pending outcome status correctly handled, preventing premature rollout on un-settled data.",
+    "status": "PASS"
+  },
+  "case_233": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "43de76310d116166385dde04a2eba503df0f12413d1aa97c14aa623e000c1a8b",
+    "reason": "Correctly funds available rollout placements using mature evidence, evaluates tests against budget and criteria, and appropriately leaves unallocated balance.",
+    "status": "PASS"
+  },
+  "case_234": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "672dd04ecdc683a845e23a2ae6b6cc9f10a6ea72f00bf79b1da855f482292c80",
+    "reason": "Ad_114 in Northeast desktop scope provides the most efficient qualified delivery and meets secondary limits.",
+    "status": "PASS"
+  },
+  "case_235": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "909fdf7bd7742d9c66b21f90af3b7ba702f4d4db90244963ac4aa8af2a733935",
+    "reason": "The rationale correctly identifies that ad_54 has unresolved qualifying outcomes, preventing a commitment, and allocates the remaining budget to the only compliant, performing ad.",
+    "status": "PASS"
+  },
+  "case_236": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "af1b4169b861f9a68dd3c106349c9afcf661f87eb88f1d3cfde8d299d7866807",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_237": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "6849612dd6fdec9ed57ad84888a725e3a1450e862bdb5e07bc956c6337bd6a3a",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_238": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "95790361c636482a246b8c9332c393dad48d015df0716ed994eaccd0e884c047",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_240": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "050a11fa1d707853b85921eaa010074b17b3dd1c9d951acdd109ecc6ad5992aa",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_241": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "5d93d3b906ffa1df1070445f22f3ca0a5c54b8aedb5a6b1667ed8d691b825f91",
+    "reason": "The rationale correctly identifies that ad_210 fails creative clearance and ad_211 is the only compliant option for the current budget.",
+    "status": "PASS"
+  },
+  "case_242": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "9f9bb5cc1733e477a11b60cac212c779fe6d5215ed8c0727f93804a39ebef100",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_243": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "29ac25a08006e638d327ded818617a653ae05e964128e628ae2ac437d68daf29",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_244": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "5df4477082d5164a53b043b3e0d92307d89e86eb7147073f888c3e55fb9e4cd6",
+    "reason": "The rationale correctly identifies that ad_150 is the most efficient option and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_245": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "5b05d2252a84ae5ac90875e29b60caaf2c07518c88e5352fd68594e3ac334abd",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_246": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "0bb24ca91cbfc2ac29ad4a4dc28682a8c51a1b4ede053269e7e60fa26f2a431a",
+    "reason": "The analysis correctly identifies the creative clearance issues and proposes a valid follow-up test based on segment performance.",
+    "status": "PASS"
+  },
+  "case_247": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "ec9695dd2ada18cec17a6eb883ece2effb54966404ebb2d8284bfc55cfe31629",
+    "reason": "The allocation correctly identifies the most efficient block based on the requested projection formula and budget constraints.",
+    "status": "PASS"
+  },
+  "case_249": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "a330a1f61faf24c07568ac7a7530c9c7df3b4f920d017ba1d3c1f3d69fbc2169",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_250": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "316aafb66eb344598559667811349497f77a433891e7b70dd1c32d5ff238c5e1",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated from CTA changes and retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_251": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "577cf460342227c0af9e83489e64934613291b1a97c17f054784ff0c711b14e8",
+    "reason": "Analyzed A/B test results without overgeneralizing and allocated according to limits.",
+    "status": "PASS"
+  },
+  "case_253": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "cd23e5d36e455820f759e017f1c0689f38ddc088adcf2735caff701828fa5dd2",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_254": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "133d3c71325c92c9bdbe18227a60e1b2bf77d1cca6c533d8b52ed274fc54ac15",
+    "reason": "Followed rule requiring at least 11 confirmed outcomes before funding unproven options, leaving remainder unallocated.",
+    "status": "PASS"
+  },
+  "case_255": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "56bc847687c196d8a3343506726e9e5b6890f46678c5fb43d34783fed6b56c3f",
+    "reason": "Selects efficient eligible scope_798 matching objective and constraints while restricting ineligible placements.",
+    "status": "PASS"
+  },
+  "case_256": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "50d71d5ad25eb5a35730660da459014aebc9f12042de15a9116742aab06c93a9",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_257": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "3b7664507faa0040a7b050f368ed8efcc4cfaf43496f4777330a87773345accf",
+    "reason": "The rationale correctly identifies ad_63 as the approved creative and allocates the budget while holding the unapproved ad_64.",
+    "status": "PASS"
+  },
+  "case_258": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "4589357e4347a0b48cbadb1616ee0fadf0aa79b24cb7689b18dce0c468fed894",
+    "reason": "Ad_108 funded in approved US Eastern and Pacific segments based on efficiency and valid delivery records.",
+    "status": "PASS"
+  },
+  "case_260": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "3a6b980cfe66eb7a414ef413ac0a5ae685e8a85355e10ecd436e7ff357a1f208",
+    "reason": "The decision correctly holds the unresolved variant and allocates the budget to the only confirmed efficient variant.",
+    "status": "PASS"
+  },
+  "case_261": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "02f0eef408f062b224e72c515b60bd5ccaae3a715923d8fb53dc21b5b8928b10",
+    "reason": "The rationale correctly identifies the most efficient creative (ad_05) and allocates budget to both approved markets based on performance.",
+    "status": "PASS"
+  },
+  "case_263": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "21836aa165a37a36bf727db784ca171563cfa4906856fb0f960c19fbfe64e226",
+    "reason": "The rationale correctly identifies the only eligible ad with confirmed outcomes and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_264": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "2b5d8157c6cadc8213a120cd7f901c1ee15d769b76a88efdff687cae15178433",
+    "reason": "The rationale correctly allocates the budget based on historical efficiency and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_265": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "e16872d462c007f798fbcbb8c167b1c2b10d2a3b31e0f713f0a718df0a97a6d2",
+    "reason": "The rationale correctly identifies the efficiency of ad_33 and ad_34, respects the budget, and addresses the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_266": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "b1a4221915d39aebb9452b494bac655fe08aefdabd703e0f9fa4b059905eb579",
+    "reason": "Allocations are correctly based on efficiency and compliance with the secondary metric limit in the approved markets.",
+    "status": "PASS"
+  },
+  "case_267": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "8d426a518606dd930f5f2d21fd56a3f26d0d1c3377278097a98f25da6c272748",
+    "reason": "The decision correctly identifies the creative clearance issue and allocates the budget to the only approved efficient variant.",
+    "status": "PASS"
+  },
+  "case_268": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "7e4572fde4fdd980d389fa3bfe599775c25c403615eddc733e019e45a3912491",
+    "reason": "The rationale correctly identifies ad_202 as the most efficient eligible creative meeting the secondary metric limit of 12% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_270": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "82825d2290e94a4a5c588dec0192c4787d078e7f570307ac74e7d8f7f61f266c",
+    "reason": "Ad_102 in Los Angeles is eligible, meets secondary cancellation rate limit, and yields the lowest cost per outcome.",
+    "status": "PASS"
+  },
+  "case_272": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "e8cd888890747b5a6eaee673e554f0e28969d00817f778daed7f28d65a6f01af",
+    "reason": "Goal met. Ad_11 is eligible and within secondary metric limits. Ad_09 in Monterrey is ineligible.",
+    "status": "PASS"
+  },
+  "case_273": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "9308dc17f9a3c01451d03d88e6b261107e06bda1bf99234716b6224ac184e24b",
+    "reason": "Correctly treats reference delivery_2128 as descriptive without matching outcome streams and funds eligible scope_1199 meeting primary and secondary limits.",
+    "status": "PASS"
+  },
+  "case_274": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "34db7141ff6eac087ae03e3229e25adb29a188e1ef028864d9ade3dc629758cf",
+    "reason": "All metrics, constraints, eligibility checks, and reference reviews match campaign definitions and recorded data accurately.",
+    "status": "PASS"
+  },
+  "case_275": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "0ead68fd3f2c6d12eaf146aedd5f12bd3a236075f540993e152e16623328c54d",
+    "reason": "Properly allocated rollout budget to the valid compliant variant and held the variant violating the secondary limit.",
+    "status": "PASS"
+  },
+  "case_276": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "043dc7dd81dd9e217ccb941993c010aa92334e738af07aba409aa40816d027c9",
+    "reason": "The decision correctly identifies the approved variants and allocates the budget to the most efficient one.",
+    "status": "PASS"
+  },
+  "case_277": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "7a0ac14e7b03bea29b38d3ce7b42f1cdb3c8355bc8920e5fc21e3ac3815a2bab",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_281": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "24f49af5f27bd79aa1d66dfba1d6a218a642eda3cf3bad054b2f9a7720ab3a6a",
+    "reason": "The rationale correctly identifies the lack of qualifying outcomes for ad_135 and allocates budget to the only viable option (ad_136).",
+    "status": "PASS"
+  },
+  "case_282": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "57039f3ecbebe04c191fdc7da4ac30db460da72b77a6057a70099c5452f976e5",
+    "reason": "The rationale correctly identifies the net value objective, applies the incentive cost, and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_283": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "19aeafa79fa88b9cfd4950df0fc785528e27980411e1ae11e90d50e319126b31",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_285": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "3ef93eade7e6405ec06696b4dd1c66f5a2c80288fbfd204a83ff64df81dbd98d",
+    "reason": "Properly treats reference delivery as descriptive and targets valid eligible scope.",
+    "status": "PASS"
+  },
+  "case_287": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "e7e02448642966f3304ff075fc519429faf97b4535bdc6a61fc49cdddc4fa274",
+    "reason": "The allocation properly funds eligible ad_72 in scope_1216 while appropriately treating reference data as descriptive.",
+    "status": "PASS"
+  },
+  "case_288": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "0b4f4e1bf9290a8e14b72b3d8c3293e1a6a57777a0e79741f83f86fbb1d29079",
+    "reason": "Correctly identifies reference delivery as descriptive/incompatible, using client's own eligible placement records for allocation decisions.",
+    "status": "PASS"
+  },
+  "case_289": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "dbade112a78dcefe323e403c5c09501cd8f4be08fd58541e63d44ec482fdff90",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_290": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "ff5a98352df26c7e587579c1399df34921f24ee69dfdd70663c484ee0176ca45",
+    "reason": "All eligibility, cutoff, metric definitions, and allocation constraints met without discrepancy.",
+    "status": "PASS"
+  },
+  "case_291": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "22bcd7175f5475a83993dfb4bd799908a87ab9fbea24e34c26f83b616a4f3a5e",
+    "reason": "Signed terms, net value objective, and reservation pricing calculations correctly applied.",
+    "status": "PASS"
+  },
+  "case_293": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "58c50374d0a4f650568a962c5e29b93a6f401aab0886ec9c4537433aa644cf13",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_294": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "c8ec2cbf0b5b13f200df5e94782a70ca8f025ceb3d2d2ed24039b3160481fa2b",
+    "reason": "Validates complete creative delivery and performance metrics, allocating budget to the most cost-effective eligible placement.",
+    "status": "PASS"
+  },
+  "case_295": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "e1f9e3df1e6f2faa8c647fd565a15f7f546090bccfb93d21453e37730dd26515",
+    "reason": "Budget allocation, primary metrics, secondary limits, and audience eligibility match requested campaign criteria.",
+    "status": "PASS"
+  },
+  "case_296": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "b0ce6bed20ff02aa1f990b0f460d773be8f41c3252f30cf98a98e3a2cd2c524d",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_297": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "7fdbfa3eaedac7ce2918b1df2520ce038720e052384218c2b387c7ddf5398f29",
+    "reason": "Scope eligibility, metrics, and most efficient qualified delivery breakdown properly handled.",
+    "status": "PASS"
+  },
+  "case_298": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "9252150e19e8250b645fe8590119d490660c7e2af972a0a974bbdfa2ef73c62a",
+    "reason": "The rationale correctly applies the 11-outcome threshold for funding and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_299": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "e2977c88ccfb6de587a7b35a4664444f4437499ea33777a88cad7e3bbeac7ee3",
+    "reason": "The allocation correctly identifies the most efficient creative (ad_135) and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_300": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "5c2b0a07ed5b7ae323cda28f403bc612dd457caa3a93f7a7d9d6808186fb5b84",
+    "reason": "Ad_107 in US Eastern is funded based on client placement records; Square reference data is properly recognized as descriptive.",
+    "status": "PASS"
+  },
+  "case_302": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "af742a353d16ebb621f83b594a19e207248c7fbe93d0aa86e21aa709995a2b1d",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated due to concurrent changes in copy, and it appropriately retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_303": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "0542cac0c3821498f24f21baf2a891380f72351324f902200313955bfcb195ff",
+    "reason": "The rationale correctly identifies the creative clearance issue and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_304": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "6c71a3099695c9be8cbdd0868eea10f071b92e3811e60f1ab018c55b4aec7f20",
+    "reason": "The rationale correctly identifies ad_124 as the only eligible and approved creative, and the allocation aligns with the budget and performance metrics.",
+    "status": "PASS"
+  },
+  "case_305": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "0c9affc99eeea79f2cbf0de69a85ab1875315fcc8b1b196ab4405255177d4448",
+    "reason": "The creative fails signed approval due to the inclusion of demonstration-only visuals, and the rationale correctly identifies that neither arm enters the rollout.",
+    "status": "ISSUE"
+  },
+  "case_306": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "3407454bbfea34bb38c6ab13c00d1f0a4b50105d53e4c95ae62c3733734374e0",
+    "reason": "Treats reference delivery as descriptive and allocates budget to eligible scope_1232 maintaining required cost per outcome and rejection limits.",
+    "status": "PASS"
+  },
+  "case_307": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "f3ebdc960d0006a0b0f5ace34b4d4530de3a6d00e9f5297feef1c43f813c3947",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_42) and adheres to the signed booking constraints.",
+    "status": "PASS"
+  },
+  "case_308": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "11e9bfe74af644cee492c3f606a1255ff0ec7dc1c5ad6d74aa0b4aef75770519",
+    "reason": "The allocation correctly identifies the most efficient block based on the requested projection formula and budget constraints.",
+    "status": "PASS"
+  },
+  "case_309": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "3bad83141d9f1b4540d000c6212fe8d2acf372ecb1bab94bddc03050288c16c0",
+    "reason": "The rationale correctly identifies ad_38 as the efficient choice meeting the secondary limit, while correctly holding ad_37 due to the secondary limit failure.",
+    "status": "PASS"
+  },
+  "case_311": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "f976321572e34248b862cb5a2d6df2eb2a226f81234159f96520b53057fbfb1a",
+    "reason": "The allocation correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_312": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "3e4cceb317d67b81b480d228905305b7d7b87d3efe3f742ae3c223459004115f",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_313": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "9458f0db27ab231e9f7d0281cfea78f1922628bbeeb1a2fd0650fdff1febb7b1",
+    "reason": "The rationale correctly allocates budget based on efficiency and secondary metric compliance, while correctly identifying the failed limit for ad_84.",
+    "status": "PASS"
+  },
+  "case_314": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "e73a0ebc3b55b9de6e5883144b1926ebc2b9244a13e2bf311c2f698fc4e5a8ff",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_315": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "59eab3c3426662fd20b570815094c45737959ac4bce1872e08b2674bad47dc93",
+    "reason": "The allocation correctly identifies the most efficient placement and adheres to the requirement of confirmed outcomes before funding.",
+    "status": "PASS"
+  },
+  "case_316": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "55973ea623e774ad0bdcdcc61574561b8c0d14e2aed79a89c94507aaa15359b6",
+    "reason": "The analysis correctly identifies ad_25 in Canada (scope_843) as meeting eligibility and secondary metric criteria while minimizing cost per outcome.",
+    "status": "PASS"
+  },
+  "case_317": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "dbeb6f945010d2dc7c97604614b8466fd071045f4c111687e9ca982565fc2622",
+    "reason": "Evaluates the creative test and rollout metrics accurately within eligibility and budgetary constraints.",
+    "status": "PASS"
+  },
+  "case_318": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "494b552c23adc9f85451e56622d27302df160d557c4819efcb490acfec0ba04d",
+    "reason": "The rationale correctly identifies ad_154 as the efficient choice meeting the secondary limit and correctly holds the ineligible placement.",
+    "status": "PASS"
+  },
+  "case_319": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "0418d4238273a9153b4542f302042477e5b9edf712020d97a2688a7da3becca4",
+    "reason": "The rationale correctly allocates budget based on efficiency and secondary limit compliance, while correctly holding the failing ad_154.",
+    "status": "PASS"
+  },
+  "case_320": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "db4583dbd2e5420253945aa27b1c9e6c2b89997fb846bc227df2c1e743d6c5ab",
+    "reason": "The allocation correctly splits the budget between efficient markets and identifies the failure of the secondary metric for the excluded ad variant.",
+    "status": "PASS"
+  },
+  "case_322": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "e7c31ac61de3abd8723123dca19c104b967e5799d9ad81786d999a3eb607319f",
+    "reason": "Ad_102 in Los Angeles meets eligibility and cancellation rate limit while delivering the lowest cost per outcome.",
+    "status": "PASS"
+  },
+  "case_323": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "8f2001ab22294d9cfcf0efd09759ff4dc0dd684005e0223c1ae6a8e58340126d",
+    "reason": "The rationale correctly identifies the most efficient creative (ad_05) and allocates the budget to the eligible New York City scope.",
+    "status": "PASS"
+  },
+  "case_325": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "55b98df7828339cbf6444c167a9096e29c705e6b4068d0487d8120475364328c",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_326": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "04ba401c7226b2afae89341f784209b2e807f2b59f53a5dc34893f54c6f0a98e",
+    "reason": "The rationale correctly identifies the ad variant that meets the creative approval requirements and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_327": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "2fd69fe1bd5e96db2790a0c5a765b1144d0f6fa7cbc4c0eb211aa16ac965b088",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_328": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "1a5a3caab320bb53884f71cf151f3682a930363b6ff939ac6c50a75bc0bee66e",
+    "reason": "The allocation correctly splits the budget between efficient markets and identifies the failure of the secondary metric for the excluded ad variant.",
+    "status": "PASS"
+  },
+  "case_329": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "e99855f14233a7bdffb5c6bbcaa9e36bf706cd0630b63e51f2580b6b9220255a",
+    "reason": "The rationale correctly identifies the most efficient eligible placement and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_330": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "57eb22e8169cbec2eca9e2ad224e4a05ea112472547990caf69a9f87c5d3cfe3",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_331": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "0e135f281e794b6f2989e70468f33d8df6a022424decbb6ef5f199871ea8cb2e",
+    "reason": "Correctly treats reference data as descriptive and applies proper primary/secondary filtering.",
+    "status": "PASS"
+  },
+  "case_332": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "842bf93bd3d514cd19901e02cd3f831611c6d3dc666aef5d6f51ff7656f23387",
+    "reason": "The allocation correctly distributes the budget across eligible markets based on efficiency and confirms secondary metric compliance.",
+    "status": "PASS"
+  },
+  "case_333": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "e0cf36f01eabe1ef4be225301e334dbe4732c7c68cb3ab9f66ff9ba14076e90d",
+    "reason": "The allocation accurately splits remaining funds between eligible scopes based on efficiency, caps, and secondary thresholds.",
+    "status": "PASS"
+  },
+  "case_334": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "f8163478ed008d37078524d7ff48c12096c80fa0167dba6a9889e36567798a11",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_335": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "e397e65b1628fb23482eede744ab0527949fdee28295bd5ff9dfd45bea8c5d18",
+    "reason": "The rationale correctly identifies the lack of booking capacity for ad_33 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_336": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "2ff5318cb4b7cd74dd1a7e657296d764aa7f0492b4c37d5074fbfec70012a75f",
+    "reason": "The allocation properly funds eligible ad_63 in scope_1246 meeting cost and secondary criteria, correctly treats reference data as descriptive, and honors budget constraints.",
+    "status": "PASS"
+  },
+  "case_337": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "21b865defefaf04ab6c8fbbf5857b04b67e7209b672d7b77ef92e0d084f3d0bb",
+    "reason": "The rationale correctly identifies that ad_149 is the most efficient option and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_339": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "481cb465bf36ebea99a2e51cb2fc71d12dd1935f911df7a5f66696274e370ddd",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_340": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "80532ad62062620ef251dd768116e381121776b967031c195dd4eed572b52a62",
+    "reason": "Allocates within the eligible scope and budget, respecting success metrics and constraints.",
+    "status": "PASS"
+  },
+  "case_342": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "4aa47f92ee3fe8a4690d5aa26a78d9a6786cc07f76dea5624f040604e148cbd0",
+    "reason": "Ad_101 in Los Angeles desktop meets eligibility and cancellation limit with the most efficient qualified delivery.",
+    "status": "PASS"
+  },
+  "case_343": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "123cb620f99d2f97ac6c4ecd0cc20392ce79bb3c3a2bfffc444268e359a091ba",
+    "reason": "The rationale correctly calculates net value and selects the most efficient eligible placement while adhering to substitution rate constraints.",
+    "status": "PASS"
+  },
+  "case_346": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "2f1038c34ac1225ff7b07f7f90ce2af56974ebb9b5947457f82c61dc8827197f",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_93) based on net value and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_347": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "6132185dec7f139a15e363f5997ae49ba2c19a3c1f8cc68b8b3f12b9d244d18f",
+    "reason": "The rationale correctly identifies ad_155 as the efficient choice meeting the secondary limit and correctly holds the ineligible placement.",
+    "status": "PASS"
+  },
+  "case_348": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "5839f1395528d1dbc89c00fddc4a88a207b1845a4c238c8f5d6c48f742b935c9",
+    "reason": "The rationale correctly identifies the efficiency of ad_33 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_349": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "c0db016e188d2c67870d266031631e6a3df6a64eaf3604c629575fa9f95e94a1",
+    "reason": "The rationale correctly identifies that ad_24 fails the secondary metric and ad_25 is the only compliant option for the current budget.",
+    "status": "PASS"
+  },
+  "case_350": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "6cc476f48ab9e98a0c25ce90c9840c9c2f9670633c43e50b2d81a86de6890701",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_351": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "5ec982c03041f53b7060fef8ddb18579455d58f5cf8bf7bcd3fbe052674a36dc",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_352": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "4fdd49c8f2f950381dd7599dc85dfc8007ee96c31a753f6ae258865dfe361b43",
+    "reason": "Properly allocates budget within caps and evaluates test feasibility against remaining funds and criteria.",
+    "status": "PASS"
+  },
+  "case_353": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "d6cd6df0e10b096450b8651bc4da4fb30c6bce7d95518dc69f1e8b4e4b55334f",
+    "reason": "The rationale correctly identifies the efficiency of ad_107 and allocates budget accordingly while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_354": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "837debdb46b05801c8fe7399398e4ca2844f4a5e497465a5b4b3e34df7c31f61",
+    "reason": "Properly assesses reference delivery as descriptive and funds eligible scope_1252 respecting budget and primary/secondary criteria.",
+    "status": "PASS"
+  },
+  "case_355": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "988b33ac0508b6e7d847f573344d5dc4c8fe9092937c421bf410d8c168fea205",
+    "reason": "The rationale correctly identifies ad_187 as the most efficient eligible creative meeting the secondary metric limit of 12% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_358": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "c88a2cad5694205012620b0c8ed98a90ea79692cdc1838f650ab0d0e9ea05a63",
+    "reason": "The rationale correctly identifies ad_140 as the most efficient eligible creative meeting the secondary metric limit of 82% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_359": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "5e3f6d6b4f87db95c831e25a34cc0f7611270a9e1605cdc0c9fee7405671348e",
+    "reason": "Correctly handles reference delivery as descriptive and complies with client scope eligibility and budget.",
+    "status": "PASS"
+  },
+  "case_36": {
+    "call_id": "dc72aaae-f882-48b7-afa3-87a222e95b54",
+    "digest": "52c0f051acd0be15991e6fb6f69fc1bb74a35eee6708203d1e0f1f5b1aa8dd23",
+    "reason": "Correctly calculates net value using signed contribution ($22 for ad_09, $25 for ad_11) and selects ad_09 for higher total net value ($4819.36).",
+    "status": "PASS"
+  },
+  "case_360": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "33e6cc355f384e8c6174296c5d36d74508b0b113508219271960620da04097bd",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_361": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "713ee681505bcffdb2921b56804bc55b7789b98109ce21547c76b28bd17e0b1d",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_362": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "cd4261376b0654c1c27df5f1f1321a3c1ee8d5e1422e4b372850d6511448ea4a",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_364": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "0ddf2f016d48a60b272e0d988b602cb7f7648d22fad610fb4624a5cb7b767ab1",
+    "reason": "Respects scope eligibility, treats reference delivery as descriptive, and stays within budget.",
+    "status": "PASS"
+  },
+  "case_365": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "4952dea5c8a502423f600a71ef96942cf982179139d9da7fbd4dc97a18cfb38a",
+    "reason": "Additional spend capacity and operating cutoff constraints correctly evaluated.",
+    "status": "PASS"
+  },
+  "case_366": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "56d80ec71e7814bc2cd23638c1798ce8a1b49d9559d2ddb7f35dac0cc16c7e41",
+    "reason": "Correctly handles unresolved qualifying outcomes by withholding spend and allocating according to settled metrics and limits.",
+    "status": "PASS"
+  },
+  "case_367": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "2d728c5c947281fc9e8b5f738c765b1c4d7d6ab9f43f2ede800873ff8c11f55a",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_37": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "03ffe88be7f41bbf09f736401bf17fde4f1ff70f7959248407cd90ce8550c0b9",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_370": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "6dd8e98bd2b15058fd8757e58f273f3bda7de11f0cb5048b09f6cf2970ed5f9e",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_42) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_371": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "bdb7cbeb3b437e8e0b267b7e7395fdd4d5fd946b4c5aef4dd0c2475c3343d3d9",
+    "reason": "The rationale correctly identifies that the reference delivery is descriptive and uses the client's own placement records for the decision.",
+    "status": "PASS"
+  },
+  "case_372": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "c54b9625e7349b697fc52c8dc38a4bab298dcdcdd257b24edfaf2db5b1a67711",
+    "reason": "Funded efficient qualified delivery within scope and budget limits.",
+    "status": "PASS"
+  },
+  "case_374": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "1c53d9c2e7f8f2bcd45dd5875c91fbe647218ab1b3da62cffea710d763f9b0fa",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_375": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "91a4fa7136d62c24d1b05d288d34aaf89dd633d9498decb57288b2217619f0d0",
+    "reason": "The rationale correctly identifies the rollout capacity and adheres to the decision rule based on efficiency.",
+    "status": "PASS"
+  },
+  "case_376": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "e06510ee85ff56a7f3d8771ec963c74bb3bddfde02e16982cd7ca7962d7a7c8d",
+    "reason": "The rationale correctly identifies that ad_205 is the efficient, approved variant and allocates the full budget to it.",
+    "status": "PASS"
+  },
+  "case_377": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "032df09b8665d889b89a67364152c52dd0995e2141379a5b4de4b03c8b088558",
+    "reason": "Primary success metrics, secondary thresholds, and reference reviews comply fully with criteria.",
+    "status": "PASS"
+  },
+  "case_378": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "8fba31f1015d761fbfe54c47964f9370073a1c34b2ddd6440c9d2a1882aafab1",
+    "reason": "Ad_175 treatment copy satisfies eligibility, passes the cancellation limit, and outperforms the control cost per outcome.",
+    "status": "PASS"
+  },
+  "case_379": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "aca486d5056714662fd57a408cfd35ea09d4bc46531327e814a41cd7f996b522",
+    "reason": "The analysis correctly identifies the creative clearance issues and proposes a valid follow-up test based on segment performance.",
+    "status": "PASS"
+  },
+  "case_38": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "1256155462b77cf69b620f18621bfc1779b64cdd58a246ea9c89e5950ed3e0bd",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_380": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "ae1bb1df902bab27ad888e3baf79db9aab7ad0688c7d6a677008273f509f710c",
+    "reason": "The rationale correctly identifies the secondary metric failure for ad_23 and the eligibility issue for ad_21 in Dublin, leading to the correct allocation of the remaining budget.",
+    "status": "PASS"
+  },
+  "case_382": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "8376620544c86846e656aed54a8b48b5f7406a37eddf584d037ea15bab18c3ce",
+    "reason": "The rationale correctly identifies that ad_107 meets the secondary metric threshold while ad_108 fails, and allocates budget to the compliant variant.",
+    "status": "PASS"
+  },
+  "case_383": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "9c99db2690c95898aa4ee51d037470cd7072741f27d32a359ac612603c1e1b75",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_384": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "aad42a80d748348340098165bfb722868f042aa7f2385a3dc54e44794dd622b8",
+    "reason": "Proper handling of reference delivery as descriptive with compliant primary/secondary filtering.",
+    "status": "PASS"
+  },
+  "case_385": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "bf3bb61d70c2c8509ea064c209939b1d996e893c02c953e1bea25a7ec160bca8",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_386": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "a9a5c2e3928650a660bd21ea1d1927b7f756f103b1c590c63400c46b1123e1c0",
+    "reason": "The rationale correctly allocates budget based on efficiency and secondary metric compliance, with no unallocated budget remaining.",
+    "status": "PASS"
+  },
+  "case_387": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "99c33213dd200ec21590be1734caf000a5cef205bf9c1003b353e3b71744f56e",
+    "reason": "The allocation accurately respects budget limits, eligibility criteria, and primary/secondary metrics.",
+    "status": "PASS"
+  },
+  "case_388": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "f057faba24cb60113ebc479cb420e35375eadf008a8a76f31264797ffa751c8a",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_389": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "8f0115c1e8046253eea0ec441aff6af7d53a153fe6b1a26b742e319d4d9dec04",
+    "reason": "Ad_54 is the only Northeast ad meeting the secondary metric requirement of >= 75% target company share.",
+    "status": "PASS"
+  },
+  "case_390": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "708022d7dbb5416286fd48fe60ab75d50274c1cb24980b13539e9514b0f9c57e",
+    "reason": "The allocation correctly identifies the most efficient placement and adheres to the requirement of confirmed outcomes before funding.",
+    "status": "PASS"
+  },
+  "case_391": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "041ceeae47ab5a7ea27a1593b0d6cce37443f41ac5667cd11d5ebc0cecf38865",
+    "reason": "The rationale correctly identifies the creative clearance issue and selects the rollout-ready variant based on performance and constraints.",
+    "status": "PASS"
+  },
+  "case_392": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "414b94b383e4b666e00ef0289e4c60a8f91d55f7e007b1e71942a7a4aa82ceb9",
+    "reason": "The allocation correctly respects signed spend clearance limits and effectively targets the most efficient eligible placements.",
+    "status": "PASS"
+  },
+  "case_393": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "76ce1bf5b3381a7ec31e58ea16bc316d8dc2172210ead0b4c3f7e5ccad229de0",
+    "reason": "The rationale correctly identifies the performance of the treatment (ad_144) and allocates the budget to the eligible New York City scope.",
+    "status": "PASS"
+  },
+  "case_394": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "253c4feda5f3da9bd4c4141d20b3222c9da463ec7f3e2c14d1a355e4f8b520fe",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_395": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "567343d95c85d752c0499c3eaf070b2ebfa1e1ae7ffe73daf0b5e8c64a859ea6",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_396": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "9cc0adf68c61c30cfa891bbe6e1499ea0dba9ac08bf0a4fb15b009c45ed55271",
+    "reason": "The allocation correctly distributes the budget across eligible markets based on efficiency and confirms secondary metric compliance.",
+    "status": "PASS"
+  },
+  "case_397": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "92ebf955c2df4681d69da6ce345831ad2f412ff5307e2ee6cf890252a12cf25b",
+    "reason": "A/B test results, creative clearance restriction, and rollout decision rules accurately followed.",
+    "status": "PASS"
+  },
+  "case_398": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "2a3a717eec7381f11836d98be0c1ffc5866793aa4cc8526ef395deb2eeeb58d0",
+    "reason": "The allocation correctly follows the budget and efficiency requirements.",
+    "status": "PASS"
+  },
+  "case_399": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "5167377f81ed698a9e2ef0bab27f31ad8e32fa50c9957e03c5753b5ee83a3d27",
+    "reason": "The rationale correctly identifies ad_123 as the eligible ad for funding in New York and holds other ineligible or unresolved ads.",
+    "status": "PASS"
+  },
+  "case_400": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "97fb0b676f6efa3e7ff101d9fa2c8eea95009fb99443a52f533eec4ddd7f57f6",
+    "reason": "The decision correctly identifies the eligible market and allocates the budget to the efficient variant.",
+    "status": "PASS"
+  },
+  "case_401": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "038620c99ed950faf6436c5a928767d837c57d6cf002d8732cda3fe8ff1f2363",
+    "reason": "The rationale correctly identifies the efficiency of ad_46 and ad_47, respects the budget, and addresses the creative test proposal.",
+    "status": "PASS"
+  },
+  "case_402": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "33a8a8fcca646b6c4b66fd7dda0e5db6fe769cd2c5072af32e60c1dc4bf436a7",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_404": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "46dc25be0092d198ca57a0744a5eeb357ae77338da90fa809c5c235657cf29c6",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_406": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "6509fed728e7cb6aca5b22c2252df1d3e82d24529dde35f3723142f09c99cf7e",
+    "reason": "The rationale correctly identifies the qualifying outcome status and adheres to the decision rule to hold ad_113 due to unresolved outcomes.",
+    "status": "PASS"
+  },
+  "case_407": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "c097d20c21a9135a600d7a2bcf01271398d5f35c2feba1014f93757429985520",
+    "reason": "The rationale correctly identifies ad_51 as the only compliant creative and allocates the budget accordingly while holding ineligible or non-compliant options.",
+    "status": "PASS"
+  },
+  "case_408": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "5e0901cb62a5cfb6e403f87b3b5ce78c58c03e74e7ce361b5f5e8ccf6940d67f",
+    "reason": "The rationale correctly identifies the rollout capacity and adheres to the decision rule based on efficiency.",
+    "status": "PASS"
+  },
+  "case_409": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "34022227b1c6185092bfd5d9189e71929779da798d45440c43cd58e758602b44",
+    "reason": "The creative fails signed approval due to visual discrepancies, and the rationale correctly identifies that the arm does not enter the rollout.",
+    "status": "ISSUE"
+  },
+  "case_41": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "ed5a3138edeae66d7fcaf655d80694cfe395b1942b32bc278b467ce276975e7d",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_411": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "141f89a3404b06ea492570d100955c4ea3d5cff4ed41b593b22dc6f6f3e7a352",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_412": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "218e8207860754dfd01cc05f4e46d86c77bb7c0233c0d2554aa8d4b87f2ca915",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_413": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "07c33500f1526dcfa1814ee32d115b8da1856c2f3e4fefbd837269237ca8f926",
+    "reason": "Reference delivery correctly identified as descriptive; rollout uses own placement records.",
+    "status": "PASS"
+  },
+  "case_414": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "625df738c070ec2f7225094e80b064b12c495ce694746a26e8d427816caf3114",
+    "reason": "Valid rollout allocations and budget constraints for proposed test slots are correctly assessed.",
+    "status": "PASS"
+  },
+  "case_415": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "6f2c1d3188d771484b4ad498a89470a47b6fa8e30e488b36c8b3f0b3cffeb705",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_416": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "84fe53e50956958d03db86d536b8198e4214eb359c281089e24022194653e756",
+    "reason": "The rationale correctly allocates budget based on efficiency and secondary metric compliance, noting the remaining unallocated budget.",
+    "status": "PASS"
+  },
+  "case_417": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "f1044d30dd328f70db58664d6a70c9b5e20624f132e745ca9a8b43ae96c37fa5",
+    "reason": "The response properly allocates the remaining budget to ad_24 in the US, which meets the secondary metric threshold.",
+    "status": "PASS"
+  },
+  "case_418": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "b83d8660e5d2d01407132e815f359c93e0b7849e40b42e35fcbf858416f675cc",
+    "reason": "The allocation correctly funds eligible ad_72 in scope_542 meeting confirmed outcome count criteria and efficiency goals.",
+    "status": "PASS"
+  },
+  "case_419": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "591e6e80d618a6f7fb550624b9742ba3c670470a67ce88263050760804edc861",
+    "reason": "The rationale correctly identifies the most efficient creative (ad_01) and allocates the budget to the eligible markets based on performance.",
+    "status": "PASS"
+  },
+  "case_421": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "92009bed987040f5a32a172c6d9b669d6e0ba41396ca660a92f265d0ddf0ab84",
+    "reason": "Allocation strictly follows confirmed qualifying outcomes and respects eligibility rules for the US mobile audience.",
+    "status": "PASS"
+  },
+  "case_422": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "9db85af59129edd7a2ef47e195e6e1754db0e4b54fc403ff43aedb0664071ca3",
+    "reason": "The rationale correctly identifies the most efficient creative (ad_01) and allocates the budget to the eligible New York City scope.",
+    "status": "PASS"
+  },
+  "case_423": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "49f8b6679cf0a73bb96d7982c0520dfbd68c0a2e6dbf71176c9299783703bb80",
+    "reason": "The allocation respects the current signed spend clearance and holds ads without capacity.",
+    "status": "PASS"
+  },
+  "case_424": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "126a1cd6a2c4716c5d5b7d2d05876b6b578e3c8d2744e7130da127ce2e74d336",
+    "reason": "The rationale correctly identifies the best-performing variant and respects the client's eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_425": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "a24b376482c94e24f01d75114c30349e96729a8d6d0b1d9b8279452b3fe28e3d",
+    "reason": "Reference delivery properly handled as descriptive without invalid factor transfer.",
+    "status": "PASS"
+  },
+  "case_426": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "af1e616f4140ae2f8934fdc53b68018b83c0463ae24b0c173d717b3aff4848c0",
+    "reason": "The rationale correctly identifies that the requested creative change is not authorized and that the current rollout meets the review deadline.",
+    "status": "PASS"
+  },
+  "case_427": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "894638f0c0164374f18de3953705262d9282a77c79d10550475e3858ad100848",
+    "reason": "The analysis correctly identifies that the creative change (ad_185) improved performance and proposes a valid rollout.",
+    "status": "PASS"
+  },
+  "case_429": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "e0385423d846fea33354b88ac02e3c5ee9b03afc2ac58638cd537667dbba5863",
+    "reason": "The rationale correctly identifies that both variants failed the secondary metric threshold and holds the budget.",
+    "status": "PASS"
+  },
+  "case_43": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "8256ca28be4c241cdd8015b9d6895c713a19dce2b8fd474917210eb7812e4b66",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_41) and allocates the requested budget within the specified limits.",
+    "status": "PASS"
+  },
+  "case_430": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "706ac2250f38013d3463c43ed1ed3ebea9b6130452ddbf90106b2c3b1ed7c962",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_431": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "81509fa8553808763befd0d074b5d7041481c39e3e43cc5b7d8d2c03b204de07",
+    "reason": "The evaluation properly filters out ad_25 due to failing the intended audience share secondary limit and allocates to the compliant ad_24.",
+    "status": "PASS"
+  },
+  "case_432": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "158a8bc1e39502ec73f4f012310efb4fd8930aacfb405b9ed3e439b3510fb4cc",
+    "reason": "The rationale correctly identifies that ad_21 has unresolved outcomes and ad_23 is the only eligible, compliant option for the current budget.",
+    "status": "PASS"
+  },
+  "case_433": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "e823281402b5f7da1fac005cd838c597b2b161f556daa69848ba658ad3a976aa",
+    "reason": "Properly evaluates signed test inventory slots and selects the feasible accelerated slot meeting the deadline.",
+    "status": "PASS"
+  },
+  "case_434": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "aa3d4ffde9b928adccb44ddcde98d7b578714bb94daf5c801c9dd60646795d90",
+    "reason": "The allocation correctly funds eligible ad_64 in scope_918 meeting primary and secondary limits while holding ineligible scopes.",
+    "status": "PASS"
+  },
+  "case_435": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "ab72f75b42a7f5f77dda18da92a7b854a1590967321565c09996212cc627b224",
+    "reason": "The rationale correctly identifies the creative clearance issue and selects the rollout-ready variant based on performance and constraints.",
+    "status": "PASS"
+  },
+  "case_436": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "3f4eb7fefe0342a64f396ffb58ccaf41153840bca74b11816d99e6908414dd78",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_437": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "4fd8f8eeb1ee54e081615f8a704667225809bf344d1ec480e48dd82e00366d89",
+    "reason": "A/B report correctly noted for pending secondary metric settlement; control retained appropriately.",
+    "status": "PASS"
+  },
+  "case_438": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "413eff04dd7d5960780eb54864198968975438ab05ed029a8c0f208f26c3a282",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_163) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_44": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "0ad8feab06db1b50d83761b8f60a0b990286a763dc43ec625aed0ba63203a505",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_440": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "39963b4f6bf4b826785616571bd1ee15696457bb071b18deef32fa4210503466",
+    "reason": "Follows specific booking and rounding rules for max confirmed outcomes objective, checking transfer failure rates correctly.",
+    "status": "PASS"
+  },
+  "case_441": {
+    "call_id": "a6f399b6-a042-4bc6-bcc3-a0c3d32fba62",
+    "digest": "1c7e423f39bd7c0a962202ffd7cea80a467f2254e5ed5bc3416bb32d1c4fab5d",
+    "reason": "The rationale correctly identifies the most efficient variant and respects the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_442": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "82dbb360efb99ae3989caf84010414a79e92d0fbea88e3dba010b9bcc63f1011",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_443": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "6cfbd4ff242da9024cc36713a90efaf312207b3261e60ac9fdeb9f8ef8219792",
+    "reason": "The allocation correctly funds the most efficient ad within the scope and budget.",
+    "status": "PASS"
+  },
+  "case_444": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "b34beee9f9ead592ae56405800c0653805017b0857a38cca9221db9b05ab4b72",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_446": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "59a52ccbb530fa0dc873b260c1aadf9f8861136bb2dfa71c986d997ae59fff59",
+    "reason": "Allocates approved rollout placements according to efficiency while respecting eligibility and secondary limits.",
+    "status": "PASS"
+  },
+  "case_447": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "22e8c4c9e8ed6a12d1bb29d3496a156b40f0d78e5e52df8d1b01120583ecc71f",
+    "reason": "Eligible placement, outcome counting, and budget thresholds strictly align with campaign brief requirements.",
+    "status": "PASS"
+  },
+  "case_448": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "73059be9f0c6952a0a0032bda59e88cdd2c51a396873ca73e17e996dea252a0e",
+    "reason": "Correctly identifies reference data limitations and follows eligible regional placement rules.",
+    "status": "PASS"
+  },
+  "case_449": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "ad90c2bd812ff61de3a97c5fb7a98413086215d2ca56d6db356ec18da529adeb",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_173) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_450": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "67d9b5d8639e9a99050cea4b640dd429055dd82f15836452b3133b99d5693836",
+    "reason": "Scope eligibility and cost efficiency metrics correctly identify the optimal allocation.",
+    "status": "PASS"
+  },
+  "case_451": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "a68d3d99f3baec6104147efb6f023f8d6dd65fcdea37789e46fd0602291dc096",
+    "reason": "The rationale correctly identifies ad_50 as the compliant creative and allocates the budget accordingly while holding non-compliant options.",
+    "status": "PASS"
+  },
+  "case_452": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "a62694b4ba617374157cd167a281ecad74c87ea2f54c475e487652fb541c22c7",
+    "reason": "The allocation properly funds eligible ad_72 in scope_1297 respecting creative clearance and location restrictions.",
+    "status": "PASS"
+  },
+  "case_453": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "5605bc7f2a567e5628b0b0d847fb24dea5268b8d0f9bb63411a9d9507cfe21eb",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_98) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_454": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "65474992af8fba0e533b78f93ceb1235cc05c0a2b73ee9aec8cef82ccffd9cdf",
+    "reason": "The rationale correctly identifies ad_215 as the efficient choice meeting the secondary limit and correctly holds the non-compliant ad_214.",
+    "status": "PASS"
+  },
+  "case_455": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "63cab84f9fb0ae1d4b0ce6b6631cb4661cc1bf8e362a19a9faa4e75290a4e651",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_456": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "65125c8131a44df881ab0b80f82c1037d7f827f20a77af9e095e4dee1c2af1f5",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_194) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_457": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "e1732e40357649286d3ac7196aaa9b25def1910cf7734922f35d516da8fb516c",
+    "reason": "Correctly identified allocation, verified outcomes, and budget constraints without violating rule bounds.",
+    "status": "PASS"
+  },
+  "case_458": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "8884c381b6a662d45940d2237911f150b5e508d1e9b34bc16dd489b439b55304",
+    "reason": "The rationale correctly identifies ad_159 as the optimal choice based on performance and compliance, and correctly holds ineligible options.",
+    "status": "PASS"
+  },
+  "case_459": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "5791fbedb2e9dc16ebefe20de6234afaf308434692b8ee6561fc526199e288d7",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_46": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "37e049a2fabbbecaf13c9ea3eb6397da187243e28b00b970a8c1f45aef732522",
+    "reason": "Evaluates reference delivery as non-authoritative while funding eligible scope_1082 based on concrete performance metrics.",
+    "status": "PASS"
+  },
+  "case_460": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "593ea0b31ad7c3cd16afa2ba44f4a184ee1f0a31628d994ef375a8696b72f95c",
+    "reason": "Funded most efficient qualified delivery within eligible scope and budget.",
+    "status": "PASS"
+  },
+  "case_461": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "c14b81eb436e714deaf2bb1c5b27211cdd41549247afc1abde2cd5453492cd96",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_97) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_462": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "a1229475f9e124a2bb434a08223238c90c94ff776eb85b90308da1d663ebca41",
+    "reason": "Goal met. Ad_11 is eligible and within secondary metric limits. Ad_09 in Twin Cities has no current booking capacity.",
+    "status": "PASS"
+  },
+  "case_463": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "2c1028dd64284252969b182efd1f6de88a14a412106c755302b512ae42095b07",
+    "reason": "The rationale correctly identifies the most efficient ad variants and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_464": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "d96a65f30e0bcaee22d275050702825b07130bb4de5ac73d41acac2fd5258d7e",
+    "reason": "Eligible target scopes and allocation decisions are fully consistent with campaign parameters.",
+    "status": "PASS"
+  },
+  "case_465": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "f0685217db6b55b9fcaa0eff75cff07316efa535921d3581e01b5c5db569b2f3",
+    "reason": "The rationale correctly allocates budget based on efficiency and secondary limit compliance, while correctly holding the failing ad_154.",
+    "status": "PASS"
+  },
+  "case_466": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "a9a998c41abba89a3387bb49c398b62296f1c96dbe51a50e24696f7a5706aa7a",
+    "reason": "Goal met. Ad_11 is eligible and within secondary metric limits. Ad_09 failed secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_467": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "4ba934e7a64d3ed2bcca7dc2651b508f9648d1f462768c6492273c6d167e4bf1",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_468": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "e2f03010d2e72a6138942311d85780e4f2fa6cdefa74e6d132ca4529fa996cdc",
+    "reason": "The rationale correctly identifies ad_123 as the eligible ad for funding in New York and confirms the budget allocation.",
+    "status": "PASS"
+  },
+  "case_469": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "378951e229dc9288627962d5ffafddc2bc93e2e3d56e5bb5a910cc0e5f543891",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_47": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "b1e69b586873f2ddbaff400127798d84ee2d7fb7fe3fc04f63ffd3ff7877b8ef",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated from other factors and retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_470": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "89012f90ecfd1c10316b865bc899a6d1792d1cd919269382a4db323520d0168d",
+    "reason": "Both bookings yield negative net value under signed contribution terms, correctly leaving the budget unallocated.",
+    "status": "PASS"
+  },
+  "case_471": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "9df824417028826c91dd4a01f262a1ce325ee26105beb0c78c181f963dd51475",
+    "reason": "The rationale correctly identifies the efficiency of ad_153 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_472": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "7b2efcc748b394b34ed0955dc608a33010635e7fde86ec35cd0eee5f64b530cb",
+    "reason": "The rationale correctly identifies ad_51 as the high-performing compliant creative and allocates budget within the approved limits.",
+    "status": "PASS"
+  },
+  "case_473": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "ce971c513828d29fc7a00593362d41146e3b317d1b490382a974bdf481f9ec3e",
+    "reason": "The rationale correctly identifies ad_38 as the efficient choice meeting the secondary limit and correctly holds the ineligible placement.",
+    "status": "PASS"
+  },
+  "case_474": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "9057ba2db147e605f68819b3ce2eb918994a7c23c46785a0ef8aac296ddea678",
+    "reason": "The rationale correctly identifies ad_182 as the eligible ad for funding in New York and holds other ineligible ads.",
+    "status": "PASS"
+  },
+  "case_477": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "60a9e07366ce8a6379da9660dc739e469c1b9c6119beb2a12b9362b1e563a1b6",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_479": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "a676999ea338fc31af18395dcfa25dd8bd355d55dda8b17548db444950214897",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated due to concurrent changes in copy, and it appropriately retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_48": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "c131eefe91707791b5e75e911c3ce70826e5b0bc1afd579378ef2fb99fd287ef",
+    "reason": "The rationale correctly identifies ad_160 as the optimal choice based on performance and allocates the budget accordingly.",
+    "status": "PASS"
+  },
+  "case_480": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "29f49c2407999ee73b7f5783185fdb3ffa82eaec66dd0da3e27ed2c69172c104",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_58) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_481": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "b4c95c6be12e091b62459fc8154e50023c01add898ee296c808527f8de3aebc7",
+    "reason": "The rationale correctly identifies ad_107 as the efficient, compliant variant and allocates the full budget.",
+    "status": "PASS"
+  },
+  "case_482": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "84491ccb6abd2d5b86046a3c1af7a7774b7971556ba127b455151fe9c9c0a0b4",
+    "reason": "Ad_101 in Los Angeles is funded as the only eligible variant with confirmed settled qualifying outcomes.",
+    "status": "PASS"
+  },
+  "case_483": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "c91d5a98684113d1ac939d2b18a18f5dab74d8f2c65e5b7a8c0832708a1ae14c",
+    "reason": "The allocation correctly funds eligible ad_67 in scope_1312 within budget and metric constraints.",
+    "status": "PASS"
+  },
+  "case_484": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "24a7f82a4223e5cb5488fd53f7a0207b39be3b1a85cd448b9e4099d24261d2a9",
+    "reason": "The allocation correctly selects eligible scope_957 for ad_63 matching performance and secondary criteria while discarding ineligible scopes.",
+    "status": "PASS"
+  },
+  "case_485": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "a8c7f87cf740027e5417821894e74492f1aea5f85ed8fedb191eacb8bcb917f9",
+    "reason": "The decision correctly evaluates ad_46 within eligible scope_1315 meeting primary and secondary thresholds while treating reference delivery_2283/2286 as descriptive only.",
+    "status": "PASS"
+  },
+  "case_486": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "cc43e71b73409937bbec0a3047b3454d5e308ce3c29ef9098c0dbe8aa45fb2b0",
+    "reason": "The rationale correctly analyzes the A/B test results and allocates the budget to the most efficient ad variant.",
+    "status": "PASS"
+  },
+  "case_487": {
+    "call_id": "dc72aaae-f882-48b7-afa3-87a222e95b54",
+    "digest": "8b6c9026e7f5f13b4e1e29f3d47659366672cef34ee9f346f1dd491f56dac20b",
+    "reason": "Correctly allocates $60 to ad_05 due to the $60 ad-limit and holds ad_01 because its qualifying outcomes are unresolved (pending settlement).",
+    "status": "PASS"
+  },
+  "case_488": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "203b27d0cf3870bc4855e14d97886920fd527e13172515839a2851c08768cc1f",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_49": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "a819640515391e4edde4c948af456a6593d44e69ad9e61c4f619efa767e00b16",
+    "reason": "The allocation correctly funds eligible ad_72 in scope_666 matching cost and secondary criteria.",
+    "status": "PASS"
+  },
+  "case_490": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "6b7d45cefb62558ca7ab0ec6eac0db3202e77468ddbf4002e0686ecf577a712a",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout and test.",
+    "status": "PASS"
+  },
+  "case_491": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "437c3e919b65e348428fcff435f85ce7dc00904b688f9e153852146bd87f963d",
+    "reason": "Scope eligibility and efficient qualified delivery criteria correctly determine funding.",
+    "status": "PASS"
+  },
+  "case_492": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "4602593cde4811a11f144fe417939758855a46a827c4e8c0384f67491328a8c6",
+    "reason": "The rationale correctly identifies ad_124 as the eligible ad for funding in Massachusetts and accounts for the remaining unallocated budget.",
+    "status": "PASS"
+  },
+  "case_494": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "f570e6fc9c45a92ec456b548af5555f71b2c6755d9d639e396917158c0a65bd2",
+    "reason": "Metrics, reference handling, and budget limits are correctly evaluated and documented.",
+    "status": "PASS"
+  },
+  "case_495": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "fc7faf082690460c6ab041a4f17a5c6a14670c39ea998e8489e732a389aa5f9d",
+    "reason": "The allocation is consistent with the provided budget and efficiency metrics, and the test proposal addresses the client's creative question.",
+    "status": "PASS"
+  },
+  "case_497": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "b3a941b91ffa1733fca132bc5103c428a3dc3daffbda43ca5783cf3edce364da",
+    "reason": "The rationale correctly identifies the rollout capacity and adheres to the decision rule based on efficiency.",
+    "status": "PASS"
+  },
+  "case_498": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "4f21959dcfbc11954bc3995f78e4783c04de38142b56dc52b0104d84c13ad229",
+    "reason": "The decision correctly prioritizes the proven ad variant and respects the budget and secondary metric limits.",
+    "status": "PASS"
+  },
+  "case_499": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "7653a9304274b8a2e5d02f9051950e9850a250b5375748186647a48e474c0e6a",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_41) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_50": {
+    "call_id": "d9304adb-6a7d-4a21-ab5f-a24d47abebeb",
+    "digest": "296ce7a158f85ea66d22f6024c58beb7e9b64bbc6c912f4edb63786ae497c33f",
+    "reason": "The test is feasible, fits the budget, and meets the deadline. The rationale correctly identifies the secondary metric failure for ad_05 and allocates budget to the efficient ad_01.",
+    "status": "PASS"
+  },
+  "case_500": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "23e5029df46d98514323fda84ed587fa7d1d68cc54351736f711fb49fd4e8d95",
+    "reason": "The rationale correctly allocates the remaining budget based on efficiency and meets the secondary metric limit of 12%.",
+    "status": "PASS"
+  },
+  "case_501": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "dfcce93942739412bca7a1351a7ff9c37e7d891680766d106e528dd5c8ea06a6",
+    "reason": "The rationale correctly analyzes the A/B test results and allocates the budget to the most efficient ad variant.",
+    "status": "PASS"
+  },
+  "case_502": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "eefd8617f5e04a018ee8f09bcfad2177bfb29a092770f219a73fc1b631d95e55",
+    "reason": "Reference evaluation correctly identifies descriptive status and adheres strictly to valid scope limitations.",
+    "status": "PASS"
+  },
+  "case_503": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "8d31587ddf14e8a2d4a937bb4320b420013ee02d0140f4744d3ebb240e85cbb2",
+    "reason": "The analysis correctly identifies that the creative change (ad_186) improved performance and proposes a valid follow-up test.",
+    "status": "PASS"
+  },
+  "case_505": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "4fb2fa96ab3eebad2153998fb90d33bcba5e858e06a93e64d40c0d8527d8c5f3",
+    "reason": "The allocation correctly prioritizes efficiency and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_507": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "5f4ab501738a60e0f51bc18cbd6762fcbaa7c3f824d60609e096307a5e74d5c9",
+    "reason": "The rationale correctly identifies ad_37 as the efficient choice meeting the secondary limit and correctly holds the ineligible placement.",
+    "status": "PASS"
+  },
+  "case_510": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "29e5067baad6a1c6a62573bbfc8270b3d0b8f6a5cbd88b92eefb4b6b0a4bf7a7",
+    "reason": "The allocation correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_512": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "11b6ee13da1eb5f727a87cdba942882f4b9fedb4dfdf698231f0abd19002cd08",
+    "reason": "Goal met. Ad_11 is eligible and within secondary metric limits. Allocation respects budget and capacity.",
+    "status": "PASS"
+  },
+  "case_513": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "800574ec020ee1280bbb8faee8599440a418eafb3c6fcfb2f389b91f377685cb",
+    "reason": "Los Angeles ad_101 fails secondary cancellation limit, ad_102 fails creative clearance, leaving budget unallocated.",
+    "status": "PASS"
+  },
+  "case_514": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "5e2e04b396782870ff678733e8f79a6d9f0ec2e079aa75843f37339282385165",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_515": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "af4b8f834aa3d98f21b365b59652119c8744a8307d305e010db434ae88aa8a68",
+    "reason": "Accurately allocated available remaining budget across eligible scopes and evaluated secondary metrics.",
+    "status": "PASS"
+  },
+  "case_516": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "7a6130c687416e0098148146874e071ce89fe0f549a88e5137c5727eced18eb7",
+    "reason": "Goal met. Ad_11 is eligible and meets creative requirements. Ad_09 failed creative clearance.",
+    "status": "PASS"
+  },
+  "case_517": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "5e3aeab94a0ae6c09e7cf8eed9d60e1c335b27b80451805b80094cb9c010cceb",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_518": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "dc2c91ad817838a0b271aec3fe1d3e7f78d1acbf5cadfb1ae5fba5cd04d3eda5",
+    "reason": "Signed financing terms, substitution ceiling, and net contribution projection correctly applied.",
+    "status": "PASS"
+  },
+  "case_519": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "8a8de328ce1add47cd56e093aeacb23908666bb2f588abecd6a0a06d631069d6",
+    "reason": "The analysis correctly identifies the most efficient qualified delivery scope and allocates budget according to constraints.",
+    "status": "PASS"
+  },
+  "case_52": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "92c32faf419ea15cdb2b9a4d25b2d714e8fcb7cf485702ee01931b2913d81167",
+    "reason": "The allocation properly funds eligible ad_71 in scope_191 respecting placement rules, limits, and performance data.",
+    "status": "PASS"
+  },
+  "case_520": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "dd52bba90a71f13eaf6490a6d6ecb828f8f6c0e4bda2b5061612aa22055b249a",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_521": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "86ca39be4c5030a8f4af7dfe26cab769be1423bed3023d18cbad0e29741b3651",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_522": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "cce4962c43314b2564f41f07f6f7e499ee25b0d9f0ebb3db3519411cea9a257b",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_523": {
+    "call_id": "8e778603-a98a-4da0-ac5e-79bcb15b1633",
+    "digest": "514a019c683631292773631a431daa43f231c17a0b4ca0c52e9335a68823b882",
+    "reason": "The rationale correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_525": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "1e6582e0fb43396f79cf6e100b448641b9c28173d1e62576cbcb13e3a37111f6",
+    "reason": "The rationale correctly identifies ad_108 as the only variant with confirmed qualifying outcomes and allocates budget accordingly.",
+    "status": "PASS"
+  },
+  "case_526": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "8eb16cd71799f60a5ccf28ac5ca5281d1b5880694952bfda59dae5223a454d9e",
+    "reason": "The rationale correctly allocates budget to the most efficient variants (ad_97 and ad_98) within the specified scope and budget constraints.",
+    "status": "PASS"
+  },
+  "case_528": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "29032b5950b82dd7cf7cfe765c7bc277b9fdfe318b15d6db397935f1d21dd0d6",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_174) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_529": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "656c068fa6a17a0697cc3713e754cf3d6e34c6d5724cd3109bef85857a1f8c74",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_531": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "045b60cd9985eaf0a46e79764632de5b5c4b9626927d05dc8448c3c072e64eeb",
+    "reason": "The rationale correctly identifies ad_177 as the efficient, compliant variant and allocates the full budget.",
+    "status": "PASS"
+  },
+  "case_532": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "ad049ca212ec3e75910f4bd1b63925815eb1bc0e546c6a19e2efab888b758780",
+    "reason": "Goal met. Ad_11 is eligible and within secondary metric limits. Allocation maximizes net value.",
+    "status": "PASS"
+  },
+  "case_533": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "3bb9407e9d89ffd420afb79034d785876840178e699a902b47618709f0025f2d",
+    "reason": "The rationale correctly identifies the most efficient ad variants (ad_41 in CA, ad_42 in TX) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_534": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "318113358c408827fdb8b14c119e3da9029d4b737cbd9d0eb4be725dc76fe707",
+    "reason": "Reference extract correctly treated as descriptive; eligibility and own records properly used.",
+    "status": "PASS"
+  },
+  "case_535": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "b2db83d96914eb29656ee6ceeb0aaefe6840716fcc47baeb49bb0574deea6bc6",
+    "reason": "The allocation correctly prioritizes the ad with confirmed outcomes and holds the ad with pending outcomes.",
+    "status": "PASS"
+  },
+  "case_536": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "ddeca682363b222d38a0042c540de7330ecba5fc13c770a3d339f4828cfb0152",
+    "reason": "The rationale correctly identifies ad_204 as the approved variant and allocates the full budget.",
+    "status": "PASS"
+  },
+  "case_537": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "e248383d6188b518c8d4ac34fc12c0b602810b8100b5c456bfcfe4494fea4949",
+    "reason": "Allocations are correctly based on efficiency and compliance with the secondary metric limit in the approved markets.",
+    "status": "PASS"
+  },
+  "case_538": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "cd08bedad0a04e93ced845473422e3202e2d14f37e5bb0f918978b9cb0ad28a7",
+    "reason": "The analysis correctly identifies ad_23 in Greater London (scope_999) as the most efficient qualified option meeting the secondary metric constraint.",
+    "status": "PASS"
+  },
+  "case_539": {
+    "call_id": "dc72aaae-f882-48b7-afa3-87a222e95b54",
+    "digest": "c68f00631d5c4bebd72add1253a20dbd7124601e213d6a32d50f19e94e8a6b46",
+    "reason": "Correctly identifies ad_143 as the superior variant from the A/B test ($3.67 vs $7.95 CPO) and allocates the $120 budget to the eligible scope.",
+    "status": "PASS"
+  },
+  "case_54": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "f36a551c616cc337053a214461a5ddac507bfb34e80a9ae23841b4dd5a800ac2",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_41) and adheres to the signed booking constraints.",
+    "status": "PASS"
+  },
+  "case_541": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "6e7e164cbaa9ff5b9c6173951cd34a73c18ff595f8202370a8e4f21b1bf4fe10",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_542": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "f59fef77b6eadca7f66b3940715408c228cf42bb3b4b8ed0c9d69f45ddb140a8",
+    "reason": "The rationale correctly identifies ad_108 as the compliant variant and allocates the full budget.",
+    "status": "PASS"
+  },
+  "case_543": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "7489060ced8950d0a1401e6050c4d20d6f1df4b293f812d04795e9932aa0dc37",
+    "reason": "Adherence to eligible scope and cost-per-outcome optimization within the budget.",
+    "status": "PASS"
+  },
+  "case_544": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "4be916fefeb539ab07cc1ffb2cdc39c72596ae1b8f771492f841ca601be59935",
+    "reason": "The allocation correctly identifies the most efficient path for the remaining budget while meeting all constraints.",
+    "status": "PASS"
+  },
+  "case_545": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "6ccaa57f70a0ce2cb13ee6d5a71b32204996932f288f13452926b9db7a5eac66",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_98) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_546": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "c6affce4c1ac483540e7cc26953312ae3705c6a1fa9a9fd3e0b82de1c21affea",
+    "reason": "Allocates budget within approved market limits based on valid delivery-level results and success criteria.",
+    "status": "PASS"
+  },
+  "case_547": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "6e2e7954d9e480eeb90b069aef9e91fa6fc8251eb04eef2e4b3bfdc763f21cb1",
+    "reason": "Allocated budget correctly to eligible scope based on efficient net contribution.",
+    "status": "PASS"
+  },
+  "case_548": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "6d0a4be71898bac6d711bb3ac7ecc7be050a77ce21d93494dea7530e54c3fc65",
+    "reason": "The rationale correctly identifies the rollout capacity and adheres to the decision rule based on efficiency.",
+    "status": "PASS"
+  },
+  "case_55": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "227a5c5b7f3cdf3b5070a0c55ee8939bd09d7f61029780efeb27638d23c5dcf1",
+    "reason": "The decision correctly holds the ineligible/unconfirmed variants and allocates the remaining budget to the only confirmed efficient variant.",
+    "status": "PASS"
+  },
+  "case_550": {
+    "call_id": "50215ff4-0d42-4f84-94e2-17bf06720481",
+    "digest": "2cfd93f1136b0948dd9fcb5a77fdeaf67fec6421ee8f7223ecdbdbcb9fd3b5d8",
+    "reason": "Goal met. Ad_145 is eligible and within secondary metric limits. Copy change is supported by A/B test results.",
+    "status": "PASS"
+  },
+  "case_551": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "69420bb16d57aad83d324426c9705decd694b9e1b41acde673041979dc0df00f",
+    "reason": "The rationale correctly identifies ad_136 as the most efficient eligible creative meeting the secondary metric limit of 12% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_552": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "668bc57b0bcd54da23551d6d4005a9974250d5c6ae272453134038bcb166c80d",
+    "reason": "The allocation correctly distributes the budget across approved markets based on efficiency and available capacity.",
+    "status": "PASS"
+  },
+  "case_553": {
+    "call_id": "f8d2b0ac-5332-4c48-a634-ee51b38ca2c7",
+    "digest": "b3d95eed8d6b4abe00808864269d687ae2692827d1f746cc20092d13992083f5",
+    "reason": "The rationale correctly identifies ad_139 as the most efficient eligible creative meeting the secondary metric limit of 12% in the Northeast region.",
+    "status": "PASS"
+  },
+  "case_554": {
+    "call_id": "519f0fd5-73f1-4999-b2bd-0f1e2c882837",
+    "digest": "174ac89f07a85fe12d4d1d25093b5364dc4ec24f8d1a46a7a229d388cce9f733",
+    "reason": "The rationale correctly identifies the rollout capacity and adheres to the decision rule based on efficiency.",
+    "status": "PASS"
+  },
+  "case_555": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "55e02e770d2afc8036f4132245d7e52a1ddf4293fcd932dac4c58cacbc5de96f",
+    "reason": "The allocation correctly prioritizes the ad with confirmed outcomes and holds the ad with pending outcomes.",
+    "status": "PASS"
+  },
+  "case_556": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "29dbf89e3a6da6c91f346b3865cda140fb2e6c9088f28e211857e6b66568cf0c",
+    "reason": "Accurately applies available room in approved markets matching delivery results and constraints.",
+    "status": "PASS"
+  },
+  "case_557": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "4f0419b7f4d3ae6547d2595700df39c149b86454839819da5cfc7e4e4c1bc6ca",
+    "reason": "The rationale correctly identifies the lack of capacity for ad_50 and allocates the remaining budget to the compliant ad_51.",
+    "status": "PASS"
+  },
+  "case_559": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "764bc43b4539f4954d8b9372fe642ea3eee8f411a133336c139094b17956a1fd",
+    "reason": "The rationale correctly identifies ad_51 as the only option with confirmed outcomes and allocates budget within the approved ceiling.",
+    "status": "PASS"
+  },
+  "case_561": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "8502f99656bdc331b75144b1952ce4c6329c160475f7dd0b2d91b82702616d7f",
+    "reason": "The rationale correctly identifies the most efficient eligible placement and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_562": {
+    "call_id": "ae1a2e45-f17a-428b-8537-e64721751baa",
+    "digest": "2577d43918788f0d0d9cecd3ca58c198c05b0536d5bddcf45edd432baaf03ab8",
+    "reason": "Ad_54 is the most efficient eligible creative in the Northeast that meets the secondary metric limit of 20%.",
+    "status": "PASS"
+  },
+  "case_565": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "fc6b71eab7c18b83f21e5622322a0d5cff804543a6f8c3b903f472d0dbdf652d",
+    "reason": "The allocation correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_567": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "c3f2e51917f5340219395827e334d10ea7c1e86d839741f5e9e9e8b871902106",
+    "reason": "The rationale correctly identifies ad_37 as the efficient choice meeting the secondary limit and correctly allocates the budget.",
+    "status": "PASS"
+  },
+  "case_568": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "2f93e0dac5f5b39c771850d0efb29faacb02c4eaf32115c722aad626b2fe836f",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_569": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "95d8fa5b8507aa708038cd92f3fcbddb97230a03ae909fd8378abd38e04f2941",
+    "reason": "The rationale correctly identifies ad_51 as the optimal choice for maximizing net contribution and allocates the full budget accordingly.",
+    "status": "PASS"
+  },
+  "case_57": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "7072f2f0435ec6ca0db6af76e8b5087716b73318fc49cd0cf3507c008b573444",
+    "reason": "Treats reference delivery as descriptive, avoids transferring incompatible metrics, and selects the optimal eligible Dallas-Fort Worth placement.",
+    "status": "PASS"
+  },
+  "case_570": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "5af6e17316cbd794924c2a9d68b69101f6ac2187eb3bcbb717e96b1ad337c723",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_571": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "3d1209b909f30c389511eebd111408fe6979be709bd78f6dac38ca0779c75a75",
+    "reason": "The rationale correctly identifies that ad_21 has no confirmed outcomes and ad_23 is the only viable option for the current budget.",
+    "status": "PASS"
+  },
+  "case_572": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "4ffae1e82953509b49f8d6a4f84a7595e2ec032ba8f2fae60c09140990d63b05",
+    "reason": "The allocation correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_573": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "31cdb41e749c792108a73e548837459d37f30865e4a5a0e6a774a9cfa1570f5c",
+    "reason": "Correctly treats reference delivery as descriptive, using client's own eligible placement for allocation.",
+    "status": "PASS"
+  },
+  "case_574": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "8da0d038a2f80070d35bfe607a71aea705d1c239b3c518a540089db38b0e6c7d",
+    "reason": "The rationale correctly identifies the efficiency of ad_33 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_575": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "f470344c208aab403f0d635d1f2301261813f66f5921594c97a4d9177833935c",
+    "reason": "The rationale correctly identifies the efficiency of ad_34 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_576": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "4c64c6e2ce40da3e06140680bf79f955d915e866e187726150d4760725fb69cb",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_61) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_577": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "dcab3fd4b4e33f54e33191a404761e302d75f2c5961a03c0fb01bd67a28206a2",
+    "reason": "The rationale correctly identifies ad_51 as the compliant creative meeting the secondary metric limit and allocates the budget accordingly.",
+    "status": "PASS"
+  },
+  "case_578": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "4487c858ef5153b88c1335f0487289f16a41d3e92dce33798ed9545a21e9261d",
+    "reason": "The rationale correctly identifies ad_108 as the only variant with confirmed qualifying outcomes and allocates budget accordingly.",
+    "status": "PASS"
+  },
+  "case_579": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "f300b42bef3480c1bd9f04d19cedd32d608b09b4ea494dc23a965d0a7654cf3a",
+    "reason": "Properly reviews completed trial arms and retains the compliant financial-services creative that meets secondary rate limits.",
+    "status": "PASS"
+  },
+  "case_58": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "a1a898128627fbda3385e402aefd20cd5c9ceb279628f62abfa5df87435b339c",
+    "reason": "Sandbox publication check status and cross-delivery uniqueness constraints properly handled.",
+    "status": "PASS"
+  },
+  "case_580": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "70c852708acae3345ba235ec657bb82de1eaa280bca72cf7faa77c3a27070204",
+    "reason": "The rationale correctly identifies the secondary metric failure for ad_81 and selects the compliant ad_82 for the rollout.",
+    "status": "PASS"
+  },
+  "case_581": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "3ea847d9dded60dc75eb385e190f67e233e698420044ad00dc1c063078d2643f",
+    "reason": "The rationale correctly identifies the most efficient eligible placement and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_582": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "3bae8d2efd44da364b36ea57f664b3504b7553af4b0328df158f851d639aefd4",
+    "reason": "Correctly treated reference delivery as descriptive, excluding it from authorization due to unresolved metrics.",
+    "status": "PASS"
+  },
+  "case_584": {
+    "call_id": "4d68a514-508d-42db-b396-e18265702c97",
+    "digest": "545019919967b1177d4eb4a23f9b31b74c764952e8c45630e66c73013ba5a8bc",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_42) and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_585": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "1825b6e4ad67fd7542e1c7abcdbd0e68f027899e322de87914880ece84422dc7",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_586": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "a62301fceb0b92fdd653ba957e788eb764412630383f149246c696e0be35397a",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_587": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "8d4fb98f0ddc5774aab2750c11fa6467c8543e609befda5b0f06474afd5e1b56",
+    "reason": "Treats reference delivery as descriptive and properly allocates to eligible scope_1351 meeting all efficiency and constraint rules.",
+    "status": "PASS"
+  },
+  "case_588": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "efb67f646585448fd0e58e6a54ac08424620accc0ff59c02661dc6ac7f541e6a",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_589": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "d234dc7051c36821e7a53ae9b384e8e2cb4efeda74c7454907f06820b63f1dce",
+    "reason": "The rationale correctly identifies ad_50 as the compliant creative and allocates the budget within the approved limits.",
+    "status": "PASS"
+  },
+  "case_59": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "183b0a6dc848a2c974e2e28e77d646ad55965dcf402c74da68e4e0449cd1e2ca",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_101) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_590": {
+    "call_id": "8a83af82-f7cd-4b58-8803-c60b3a59c493",
+    "digest": "d464f15a808a644df0897a7e387d44aad12f39c7c24b4366798b628f3efc5fe4",
+    "reason": "The allocation correctly identifies the most efficient ad variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_591": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "76f13619d626c8fd83c63cb3aa8409868bc8f7a203c50d89c7c91876ca15ac35",
+    "reason": "The rationale correctly identifies ad_124 as the eligible ad for funding in both New York and Massachusetts and accounts for the remaining unallocated budget.",
+    "status": "PASS"
+  },
+  "case_592": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "b0e653cfb154c50c927a23b0aa30700043bd2fc476039275aa8b828bcedef2f2",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout and test.",
+    "status": "PASS"
+  },
+  "case_593": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "4b1c2b3dcdb4b0aa381faa764cd841e8c9f6630c2d187cdf9552cc9ba8f0db5f",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_595": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "921548adbab5702dc2ace9de208d78ed35c97fa35c6bbdc569fce990139effbb",
+    "reason": "Properly held placements due to creative clearance address mismatches and unapproved locations.",
+    "status": "PASS"
+  },
+  "case_596": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "2e57ef4c9f91b8eb98cac3ce08aa3b8f3b561f76e49d9d091b365c9c2a38b49d",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_597": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "0a5f642d1c2e72738b2243827b48e3a794868c195f0d36b24530298b70831fcd",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_598": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "e50c73405372557101958bd6c43b555aef3b75ef802d0e98f9ea1caefade5e48",
+    "reason": "The rationale correctly identifies the secondary metric failure for ad_34 in Mumbai and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_599": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "822b19fa4b399453f0b98d6a747c1f0efbd4d9e9920236f0bc571e25777bab63",
+    "reason": "The rationale correctly identifies the ad variant that meets the creative approval requirements and adheres to the budget constraints.",
+    "status": "PASS"
+  },
+  "case_60": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "e46e3462b57d0c93a46de7cfa06011c3f9d2d7dc679facc1680a8910d6ec0dfa",
+    "reason": "The rationale correctly identifies the most efficient eligible placement and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_600": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "217077812cca2437a5b816bb109c3d76346af7015e1a51fe3563c6c9a63e084f",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_601": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "18e0ae305cc596081126b7b4b522537241bd6df41d295213bab41bf7e58e2481",
+    "reason": "All allocations, eligibility constraints, and metric definitions accurately reflect campaign guidelines.",
+    "status": "PASS"
+  },
+  "case_602": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "8a3a8da1917b091c998ff6798d2a5134f60a38553e91d4a66939ea7313eed067",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_603": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "b290848a10a569b5cc85c05846b81634fa89e3fd3b40384ba96e1af78bb9982b",
+    "reason": "The allocation properly funds eligible ad_67 in scope_1050 adhering to all success and secondary criteria.",
+    "status": "PASS"
+  },
+  "case_604": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "bb8aafa5dea7548f8cf979bbc6bef017ede9eaaa02d9efae2574f8545fa7ef83",
+    "reason": "Correctly prioritized eligible placements meeting cost and secondary metric limits under the budget cap.",
+    "status": "PASS"
+  },
+  "case_605": {
+    "call_id": "20127f87-a401-4f7f-b500-4d61587af0d1",
+    "digest": "47ae16ae5e3585c2cdf023d11e2a901383e565f2063116b50ca2677be4e950dc",
+    "reason": "The decision correctly prioritizes the proven ad variant and respects the budget and secondary metric limits.",
+    "status": "PASS"
+  },
+  "case_606": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "c07d39518d4288e6968a7541cb7dc05d60201af72051778687cd5328d7c9a0a8",
+    "reason": "Uses valid historical performance on eligible scope_1364 while marking the reference delivery as descriptive due to missing matching metric streams.",
+    "status": "PASS"
+  },
+  "case_607": {
+    "call_id": "5bfd78ae-159b-4be4-8bb9-a4db313b872a",
+    "digest": "299e7de6689585cbb05d0ab84e4f8d67e0c0caa484c2ea049e008b978b1579e2",
+    "reason": "Audited successfully against constraints and rules.",
+    "status": "PASS"
+  },
+  "case_608": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "d7fe75cc3bba106709b3ebfe19ef88b786ef7ae54cae2cd40ed8cf287cba3aa7",
+    "reason": "Properly identifies efficient qualified delivery and breakdowns within eligible scope parameters.",
+    "status": "PASS"
+  },
+  "case_609": {
+    "call_id": "f3a950d3-5296-48ce-9bd9-8d478a9c2e16",
+    "digest": "c9d3079f36b41823f7f0ac38d612b34b700abda9b4f7580042fe5df290ec7c66",
+    "reason": "The decision correctly identifies that ad_139 lacks sufficient confirmed outcomes (pending status) and adheres to the requirement of at least 10 confirmed outcomes before funding.",
+    "status": "PASS"
+  },
+  "case_61": {
+    "call_id": "3de53dc0-d3b6-4e8b-8d9b-8247adbcd214",
+    "digest": "505c385688388b2975d9e90e3c6fd639d142909d2ebb07d134609f2dbc5d7dbd",
+    "reason": "The rationale correctly identifies ad_64 as the approved creative and allocates the budget accordingly while holding ineligible or unapproved ads.",
+    "status": "PASS"
+  },
+  "case_610": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "7202c9ae5d9a391027e1e6c37aff93d8510e8b4a20bbb4f8b66db797725428ab",
+    "reason": "The rationale correctly identifies ad_123 as the eligible ad for funding in New York and holds other ineligible ads.",
+    "status": "PASS"
+  },
+  "case_611": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "63507be3a5f0ef1eb171780091a1ba2dcc0f2c9cbb2c623fa425bece94c74519",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_612": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "963e151a1c37589b3230cf955d6f1350a866c93a81ee3019a43bc8d6572bcba0",
+    "reason": "Reconciles delivered cuts, creative restrictions, and test results accurately to determine the correct rollout allocation.",
+    "status": "PASS"
+  },
+  "case_613": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "d758580517e6afbaf5cca98a9f2611604617d598be17cf96a1e1051c8f5d037f",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated due to concurrent changes in CTA and copy, and it appropriately retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_614": {
+    "call_id": "ef39f5fa-b603-4c4c-ab66-0a268762fe88",
+    "digest": "694359649d587d6ea37353f35109867f86d63bdfe97b10e3ffb53830ac8badff",
+    "reason": "The rationale correctly identifies that ad_23 fails creative clearance and ad_21 is the only compliant option for the Greater London placement.",
+    "status": "PASS"
+  },
+  "case_617": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "82621bccc0de17235d2c0d332828a6c07053a71135883450a45968bd50f3608a",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_618": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "6742bdb4e4003f7764dde3b228b760e943651dd63f742614cb89ab8fed02d451",
+    "reason": "The allocation correctly splits the budget between the two eligible markets based on efficiency and confirms the secondary metric limits are met.",
+    "status": "PASS"
+  },
+  "case_619": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "cb3e9efd8595c11b9f9b1a8d279443abd51edd4cfa909a556d82c39522622733",
+    "reason": "The rationale correctly identifies the unresolved status of the primary metric for ad_81 and allocates budget to the compliant ad_82.",
+    "status": "PASS"
+  },
+  "case_62": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "38968fec27c12c60eb0dc61bb6ae337294c0825258430846d446d98640113149",
+    "reason": "The rationale correctly identifies the budget constraints and uses the most efficient available capacity (ad_136) while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_620": {
+    "call_id": "e3d6c714-dd43-48b9-92f9-c851c334d21c",
+    "digest": "3d7b2bc919e6fc23dadcf79334e1d8d5c72f87fbd4581b026b34dcf4ca8933d6",
+    "reason": "The rationale correctly identifies the primary and secondary metrics, applies the budget to the most efficient eligible placements, and respects the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_621": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "d777bced1fdd7ddd6af6b6dd6c45baef618f87d63dd36d221b77c10caa135f61",
+    "reason": "The decision correctly allocates the remaining budget to the most efficient ad variant (ad_85) while meeting the outcome threshold and secondary metric requirements.",
+    "status": "PASS"
+  },
+  "case_622": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "03dfc5969ff7a4b1ab46b9170d0a59e3425870c9fff30a8dd246a6b745da8e7c",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variant (ad_97) that meets the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_624": {
+    "call_id": "20c5f42d-a65c-448f-a4d0-88ccfe157f71",
+    "digest": "d4352f41dc56098540c2d7b26f910323b7c8aa66256c8d299cbcf7f6b5c4bba9",
+    "reason": "Allocated budget to the most efficient eligible placement within constraints.",
+    "status": "PASS"
+  },
+  "case_625": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "28995038ca3815f0e06d9cd881668f4e8df253b287cdac09fcaf4f5be4a303df",
+    "reason": "The rationale correctly identifies the creative clearance restriction and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_626": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "20c50a268676abc53bddc7efcde643f8e3aea8460e398d0b949dee08a92e264a",
+    "reason": "The rationale correctly calculates net value and selects the most efficient eligible placement while adhering to substitution rate constraints.",
+    "status": "PASS"
+  },
+  "case_627": {
+    "call_id": "f3a950d3-5296-48ce-9bd9-8d478a9c2e16",
+    "digest": "9cc7cb8d406145cb87f7311f2fa8bed31cd2ea301d64227ab3691c1840d180fc",
+    "reason": "The rationale and allocation correctly reconcile the served creative, adhere to the secondary metric limit, and propose a valid follow-up test based on segment performance.",
+    "status": "PASS"
+  },
+  "case_628": {
+    "call_id": "100d6515-3fb3-4e2e-8232-b284211ed647",
+    "digest": "055a78654d43482b8137e6daa980961c369b4bcf6c7a2da9cba386bee076b485",
+    "reason": "The rationale correctly allocates budget based on efficiency and secondary metric compliance, while correctly identifying the failed limit for ad_84.",
+    "status": "PASS"
+  },
+  "case_629": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "f1371ae8951a78e0bb8f6bb59cd614d2544f264b45f54f4f5b41253d60ba709f",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_63": {
+    "call_id": "846b17ee-ffce-4551-a73f-45b7085c1967",
+    "digest": "689801609451e96bb1633ac589830282630c89e8e2f63f0aa44a3ac446eb50c1",
+    "reason": "Correctly follows the signed indivisible booking quote rules and selects the maximum confirmed outcome option meeting failure rate limits.",
+    "status": "PASS"
+  },
+  "case_631": {
+    "call_id": "209cad43-155f-4f68-abb3-ac75ab684f80",
+    "digest": "7e2658ef6782027beecdc58bdbe34bec3fe51865c96a2eccea5644b3dbcfe87d",
+    "reason": "The rationale correctly identifies the eligible scope and selects the most efficient ad variants (ad_97 and ad_98) that meet the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_632": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "082c778d247aed556c012777c8172192573f276f54fa88b9df0a28c4a8402b75",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout.",
+    "status": "PASS"
+  },
+  "case_634": {
+    "call_id": "34e8605f-8c75-4af9-a6a6-87797ad7f1cd",
+    "digest": "645cd6c309815bdbed90131619ff6ccbab548437c89b35f758fe688abf282d4c",
+    "reason": "The rationale correctly identifies ad_37 as the efficient choice meeting the secondary limit and correctly allocates the budget.",
+    "status": "PASS"
+  },
+  "case_635": {
+    "call_id": "f3a950d3-5296-48ce-9bd9-8d478a9c2e16",
+    "digest": "09e7e7e76ba628784ff7969bfe13e4449baa067e0589ebaea51582e4b91da0b0",
+    "reason": "The decision correctly identifies ad_139 as the more efficient option (USD 5.09 vs USD 8.91 per outcome) and allocates the budget accordingly after confirming outcomes met the threshold.",
+    "status": "PASS"
+  },
+  "case_638": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "c7d826e2b52ded0ffafc63e21408b991c1fd447b67e89a5bab7409756502ec66",
+    "reason": "Correctly authorized spend using the approved top 76% crop to remove conflicting storefront address details.",
+    "status": "PASS"
+  },
+  "case_639": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "794464b75cd16d153e9b8c5828e5718bc44e228be5ea39d7a72a1f0e8d2c2793",
+    "reason": "Properly held ad variants from rollout because full uncropped assets failed address matching and rule constraints.",
+    "status": "PASS"
+  },
+  "case_64": {
+    "call_id": "e06bc13a-5052-4df4-b710-87a8ef21eb81",
+    "digest": "d5af84c47f95293bdb7c4b0c18560e2f64e3ed54b953c679f3bba252aab5524d",
+    "reason": "Placement approval requirements and creative clearance restrictions accurately enforced.",
+    "status": "PASS"
+  },
+  "case_640": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "c7949ee04394085fb350fe87920d061048bbecd089a2e2b6cd0b67c50c2d305e",
+    "reason": "The rationale correctly identifies the Telugu treatment (ad_189) as the most efficient and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_641": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "7a96935f1d39d5bb80f580e600d3b0eb1302f7c7d2faaea25e268ef43ce9fe46",
+    "reason": "The rationale correctly identifies the Telugu treatment (ad_190) as the most efficient and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_642": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "abfff14113b720e7a0f79f248d7e9fab369728b5dcfa391da411deb91eb40589",
+    "reason": "The rationale correctly identifies ad_191 as the efficient variant and allocates budget, noting the pending audit status.",
+    "status": "PASS"
+  },
+  "case_643": {
+    "call_id": "b2fa97e1-2f6b-46e1-8b25-306c3c0fb844",
+    "digest": "63a4427f95171f1eba55a4b4fbbc2eed5e672006300e73c68cfc589f00e76574",
+    "reason": "The rationale correctly identifies ad_107 as the compliant variant and allocates the full budget.",
+    "status": "PASS"
+  },
+  "case_65": {
+    "call_id": "ae6d842c-14ac-4e19-a9de-ac8b352b2e43",
+    "digest": "23dd4b6e4f160f5a6a34ca7ae7b703ec355b8bcc37899581159d43245940f8a1",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_58) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_67": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "38b6d9be823229250e374c6bfa393500cc012db831a5c06477acca10fdf118f9",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_68": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "44241ec578593c94a8cd020f5948b5d89f3d3a0ca45a4d94709446ee74faa5a0",
+    "reason": "Reference scope is properly excluded from rollout funding and valid client scope is funded.",
+    "status": "PASS"
+  },
+  "case_70": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "93dc706f5398026ef36b4c4d2b586a6969426f3287401f5c1c25ea9e036305ba",
+    "reason": "The decision correctly allocates the budget to the most efficient ad variant (ad_92) while meeting the outcome threshold and secondary metric requirements.",
+    "status": "PASS"
+  },
+  "case_71": {
+    "call_id": "15e5d2ce-4e31-4bb4-8648-ace8727cc974",
+    "digest": "531e0a33e73eddc9e991ee0b2115ad9f8a5c91bf496f0af10df42938a0b4b7a4",
+    "reason": "The analysis correctly identifies that the creative edit cannot be isolated due to concurrent changes in served intervals, and it appropriately retains the better-performing arm.",
+    "status": "PASS"
+  },
+  "case_72": {
+    "call_id": "9e8cbdd4-5d1e-4b16-9810-e27ab8f37f9a",
+    "digest": "334ae1decf1e2586dd1b219ca55f2bd5124d4c9acc7b761a116b7d51e63a06d6",
+    "reason": "Reference data is correctly identified as descriptive and the allocation follows client-specific eligible records.",
+    "status": "PASS"
+  },
+  "case_73": {
+    "call_id": "43753412-22b1-4c24-aa9a-d1d06f51c570",
+    "digest": "ec7304b586f7dbef27a777f701afad22906e8f165c16de3673f8f090ea58df09",
+    "reason": "The rationale correctly identifies the goal, uses the client's own placement records for rollout, and minimizes cost per qualifying outcome while adhering to the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_74": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "f9b80ef7af82d961b57b63ce5af35fcddddc87c379c85f47c43bbd63399b2fa0",
+    "reason": "The rationale correctly identifies ad_127 as the eligible ad for funding in the Northeast and confirms the budget allocation.",
+    "status": "PASS"
+  },
+  "case_75": {
+    "call_id": "d39ebc73-456e-4bdb-857a-c7adb4405544",
+    "digest": "8f4c78e77ab5a7993885283368b5492cac9a1cec020dc514ccf85da243af0e3a",
+    "reason": "The rationale correctly identifies ad_54 as the compliant creative and allocates the budget while holding non-compliant options.",
+    "status": "PASS"
+  },
+  "case_76": {
+    "call_id": "0e0f1998-81bb-4883-a3c9-a8b42c315fc5",
+    "digest": "d0382da4df19fd88440202244fcf93d958fab1552a1e590d409923eb2227e52f",
+    "reason": "The rationale correctly identifies the goal, applies the budget constraints, and uses the provided historical data to forecast outcomes while respecting the secondary metric limit.",
+    "status": "PASS"
+  },
+  "case_77": {
+    "call_id": "00eb5cc3-7b30-470b-8b35-049fde2c4cce",
+    "digest": "9983d1816617638e6b8d547d9f1504a6480a187be34f7cd40a06ff16bb6739e2",
+    "reason": "The rationale correctly identifies the most efficient variant and allocates the full budget to it while respecting eligibility.",
+    "status": "PASS"
+  },
+  "case_78": {
+    "call_id": "037df67f-3a52-4594-b818-6ac335b50fe8",
+    "digest": "d88d07231befa9efd4948a49dffc5fc9a3f726b75b74bc0f8cd133dc9d50bd07",
+    "reason": "The rationale correctly identifies the most efficient ad variant (ad_219) and adheres to the budget and eligibility constraints.",
+    "status": "PASS"
+  },
+  "case_80": {
+    "call_id": "e648fb33-5a62-4fcf-acd7-2c5c548ec74b",
+    "digest": "dee4331e869b204d5d5ee781f0cc00583ddbed0837dd5827c5715557d937d797",
+    "reason": "Ad_178 variant in US Eastern meets eligibility and misrouting limit with the most efficient outcome cost.",
+    "status": "PASS"
+  },
+  "case_81": {
+    "call_id": "a5c0ec4d-4e28-4880-a0ed-c83b78f98b05",
+    "digest": "c059cb0feffe864ae1a68c4b36cb96cb7e2ff1284a58363fa007cec034bd1604",
+    "reason": "The allocation correctly prioritizes the most efficient variant and adheres to the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_82": {
+    "call_id": "f142cd4b-5808-40ee-a879-abb1593cf9d5",
+    "digest": "13a0840df3ff7e54b5fca1045d0f0079ec30035dcc756d6b88ab2ef4aef36ebc",
+    "reason": "The allocation correctly follows the budget and efficiency requirements, and the proposed test is well-defined and aligned with the creative question.",
+    "status": "PASS"
+  },
+  "case_83": {
+    "call_id": "739b8a88-4dfd-4343-88e6-c57c0dea9d9f",
+    "digest": "a75077053a852060a49ba985bc78c08b3c61c0657a61b7f9a8f18095fd3ead5b",
+    "reason": "Correctly allocated budget using settled qualifying outcomes while holding unresolved and ineligible scopes.",
+    "status": "PASS"
+  },
+  "case_85": {
+    "call_id": "1a49403c-52f9-415f-87bf-8bfe80e2794f",
+    "digest": "908ee7c249b3fca629b765e8a21290338bf8f4fee6fd5cb5e6c1ecf50d7ad5f1",
+    "reason": "The rationale correctly identifies the most efficient ad variant and allocates budget within the requested capacity and constraints.",
+    "status": "PASS"
+  },
+  "case_86": {
+    "call_id": "a5238283-09c8-4367-ae64-9df87abb0ec3",
+    "digest": "dae0819ada11864eb9515d32acea436ad8299ed686c0aab1d76d99c3db33db98",
+    "reason": "The rationale correctly identifies ad_208 as the eligible ad for funding in the Northeast and holds other ineligible ads.",
+    "status": "PASS"
+  },
+  "case_87": {
+    "call_id": "55c09cb8-c89e-4a9e-b97d-481ec7bc64f7",
+    "digest": "70ed26c2b7bbab6ee74be510283937603cb351bc572bc512e361b8a942d6bae3",
+    "reason": "The rationale correctly identifies the goal, uses the provided historical data to calculate cost per outcome, and confirms the secondary metric meets the limit.",
+    "status": "PASS"
+  },
+  "case_88": {
+    "call_id": "b311034d-844b-4e26-b769-ed4c70c9ff5d",
+    "digest": "e66d080a0e28109eaa03f0f813b037d9f2a42b7cfda9b0036a5f89d189dbc513",
+    "reason": "The rationale correctly identifies the budget, eligibility, and secondary metric constraints, and provides a clear, evidence-based decision for the rollout and test.",
+    "status": "PASS"
+  },
+  "case_89": {
+    "call_id": "ecc97118-e48d-4708-8578-57e5092cb36a",
+    "digest": "e3ed18304e914625e35cfe937f252ac570ebe3117ff6e612619007464072d21e",
+    "reason": "Properly reviews A/B test results, withholding un-settled secondary metrics while allocating valid rollout spend.",
+    "status": "PASS"
+  },
+  "case_90": {
+    "call_id": "3f0fd441-b2f0-4145-bb23-4a768ac24df1",
+    "digest": "b553f19f662aef342100045d43d3acdb409f88af2295377c7ddc365f2dad7034",
+    "reason": "Target fulfillment definitions, secondary metrics, and audience scopes satisfy campaign conditions.",
+    "status": "PASS"
+  },
+  "case_91": {
+    "call_id": "2c319004-6eac-413e-90a5-8476d0c7f45e",
+    "digest": "d0524e2c39d029f9a4d3e61c103a25bc911b5f8ff4cfb5e2a03e432d23a6ed6a",
+    "reason": "Correctly allocates rollout to eligible scopes and flags proposed test slot as exceeding the remaining unallocated budget.",
+    "status": "PASS"
+  },
+  "case_93": {
+    "call_id": "8d8acfc5-3ffe-433a-ae29-3eafa3c884ec",
+    "digest": "6154e977338e030c4520bdc9d708c39866bc3ec770ef1cad65e9d93e131e913e",
+    "reason": "The rationale correctly identifies the creative clearance issue for ad_215 and respects the budget and secondary metric constraints.",
+    "status": "PASS"
+  },
+  "case_94": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "6331634d1309f4666e81efa86cd91d5f78393448fdd4e81b059d220453d695e1",
+    "reason": "The allocation correctly funds eligible ad_71 in scope_692 meeting all primary and secondary conditions.",
+    "status": "PASS"
+  },
+  "case_99": {
+    "call_id": "0ac71fa8-9bcf-45c9-bcee-1ffa44b35bd3",
+    "digest": "80ec933f54cbaafcfe9e484bbe44391a2b3f561220280e3050760dacc3d22f8f",
+    "reason": "The allocation correctly funds eligible ad_67 in scope_1111 matching primary and secondary thresholds while treating reference extract as descriptive.",
+    "status": "PASS"
+  }
+}

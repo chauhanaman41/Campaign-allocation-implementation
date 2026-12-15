@@ -29,10 +29,11 @@ def run(dataset, output, run_dir, requests="marketing_requests.csv", inspections
     manifest = {
         "run_id": str(uuid.uuid4()), "started_at": datetime.now(timezone.utc).isoformat(),
         "requests": requests,
-        "inputs": {str(p.relative_to(dataset)): hashlib.sha256(p.read_bytes()).hexdigest() for p in dataset.rglob("*") if p.is_file()},
+        "inputs": {str(p.relative_to(dataset)): hashlib.sha256(p.read_bytes()).hexdigest() for p in dataset.rglob("*") if p.is_file() and (not p.name.startswith("sample_") or p.name == requests)},
         "code": {str(p.relative_to(code_root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in code_root.rglob("*.py")},
         "model_calls": 0, "input_tokens": 0, "output_tokens": 0, "estimated_cost_usd": 0,
     }
+    manifest["media_observations_sha256"]=hashlib.sha256((code_root/"media_observations.json").read_bytes()).hexdigest()
     manifest["trace_directory"] = "traces/" + manifest["run_id"]
     trace_directory = run_dir / manifest["trace_directory"]
     trace_directory.mkdir(parents=True)
@@ -55,6 +56,7 @@ def run(dataset, output, run_dir, requests="marketing_requests.csv", inspections
     write_csv(temporary_output, rows)
     temporary_output.replace(output)
     manifest.update(request_count=len(rows), output_sha256=hashlib.sha256(output.read_bytes()).hexdigest(), review_cases=sum(bool(x) for x in states.values()))
+    manifest["consumed_usage"]=summarize(consumed_calls.values(),len(rows))
     preprocessing_calls=dict(consumed_calls)
     if usage_ledger:
         for line in Path(usage_ledger).read_text(encoding="utf-8").splitlines():

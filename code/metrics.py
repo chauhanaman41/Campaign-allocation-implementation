@@ -23,7 +23,7 @@ def compute(delivery, evidence, extra_secondary=()):
     q = outcome["count"] if settled(outcome, r["as_of"], "count") else None
     n = secondary["numerator"] if settled(secondary, r["as_of"], "numerator") else None
     d = secondary["denominator"] if secondary else None
-    rate = number(n) * 100 / number(d) if n is not None and d else None
+    rate = secondary_value(n,d)
     ok = None if rate is None else (rate <= number(r["secondary_limit_pct"]) if r["secondary_operator"] == "<=" else rate >= number(r["secondary_limit_pct"]))
     extra = {}
     for req in extra_secondary:
@@ -67,3 +67,30 @@ def serialized(c, r):
         entry["additional_secondary_checks"] = c["extra_secondary"]
     return entry
 
+
+
+def secondary_value(numerator, denominator, unit="percent"):
+    """Use a matching numerator and denominator in their original units."""
+    if unit not in {"percent","USD_per_event","count"}:
+        raise ValueError("Unsupported metric unit")
+    if numerator is None:
+        return None
+    if unit=="count":
+        return number(numerator)
+    if denominator is None or denominator<=0:
+        return None
+    return number(numerator)*(100 if unit=="percent" else 1)/number(denominator)
+
+
+def projected_account_rate(allocation):
+    """Constant historical exposure per dollar, for divisible options only."""
+    numerator=denominator=number(0)
+    for candidate,amount in allocation:
+        if not amount:
+            continue
+        if amount<0 or candidate["spend"]<=0 or candidate["n"] is None or not candidate["d"]:
+            return None
+        scale=number(amount)/100/candidate["spend"]
+        numerator+=scale*candidate["n"]
+        denominator+=scale*candidate["d"]
+    return secondary_value(numerator,denominator)

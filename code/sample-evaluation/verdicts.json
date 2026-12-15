@@ -1,0 +1,580 @@
+[
+  {
+    "case_id": "case_01",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 4}",
+      "Verified brief, 4 placements and 27 citations. Rollout: ad_12 in scope_110 USD 55.0, ad_13 in scope_29 USD 110.0. Balance USD 15.0.",
+      "Completed comparison attribution requires semantic and creative review.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 4,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_01.json"
+  },
+  {
+    "case_id": "case_02",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 9}",
+      "Verified brief, 20 placements and 90 citations. Rollout: ad_04 in scope_40 USD 77.0, ad_05 in scope_54 USD 77.0. Balance USD 17.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 9,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_02.json"
+  },
+  {
+    "case_id": "case_03",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 20 placements and 90 citations. Rollout: ad_06 in scope_76 USD 73.0. Balance USD 112.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_03.json"
+  },
+  {
+    "case_id": "case_04",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 4}",
+      "Verified brief, 20 placements and 122 citations. Rollout: ad_16 in scope_69 USD 81.0. Balance USD 84.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 4,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_04.json"
+  },
+  {
+    "case_id": "case_05",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 16}",
+      "Verified brief, 20 placements and 130 citations. Rollout: ad_21 in scope_117 USD 87.0, ad_23 in scope_88 USD 74.0. Balance USD 21.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 16,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_05.json"
+  },
+  {
+    "case_id": "case_06",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 5}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_27 in scope_02 USD 74.0, ad_27 in scope_104 USD 86.0. Balance USD 0.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 5,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_06.json"
+  },
+  {
+    "case_id": "case_07",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 6}",
+      "Verified brief, 16 placements and 89 citations. Rollout: ad_28 in scope_48 USD 78.0, ad_31 in scope_92 USD 65.0. Balance USD 57.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 6,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_07.json"
+  },
+  {
+    "case_id": "case_08",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 20 placements and 106 citations. Rollout: ad_36 in scope_119 USD 82.0. Balance USD 49.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_08.json"
+  },
+  {
+    "case_id": "case_09",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 9}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_38 in scope_118 USD 98.0, ad_40 in scope_90 USD 66.0. Balance USD 36.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 9,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_09.json"
+  },
+  {
+    "case_id": "case_10",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 5}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_41 in scope_42 USD 103.0, ad_41 in scope_36 USD 74.0. Balance USD 0.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 5,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_10.json"
+  },
+  {
+    "case_id": "case_11",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 4}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_47 in scope_17 USD 78.0, ad_48 in scope_96 USD 66.0. Balance USD 56.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 4,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_11.json"
+  },
+  {
+    "case_id": "case_12",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 13}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_53 in scope_101 USD 75.0, ad_53 in scope_46 USD 50.0. Balance USD 0.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 13,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_12.json"
+  },
+  {
+    "case_id": "case_13",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 1}",
+      "Verified brief, 16 placements and 73 citations. Rollout: hold. Balance USD 200.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 1,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_13.json"
+  },
+  {
+    "case_id": "case_14",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 9}",
+      "Verified brief, 20 placements and 90 citations. Rollout: ad_60 in scope_14 USD 88.0, ad_59 in scope_57 USD 69.0. Balance USD 3.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 9,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_14.json"
+  },
+  {
+    "case_id": "case_15",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_63 in scope_99 USD 70.0. Balance USD 101.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_15.json"
+  },
+  {
+    "case_id": "case_16",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 12}",
+      "Verified brief, 16 placements and 106 citations. Rollout: ad_70 in scope_121 USD 89.0, ad_69 in scope_93 USD 30.0, ad_70 in scope_93 USD 45.0. Balance USD 36.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 12,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_16.json"
+  },
+  {
+    "case_id": "case_17",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 8}",
+      "Verified brief, 16 placements and 76 citations. Rollout: ad_73 in scope_114 USD 69.0, ad_71 in scope_63 USD 59.0. Balance USD 0.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 8,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_17.json"
+  },
+  {
+    "case_id": "case_18",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 12}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_76 in scope_12 USD 78.0, ad_75 in scope_122 USD 68.0. Balance USD 54.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 12,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_18.json"
+  },
+  {
+    "case_id": "case_19",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 3}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_82 in scope_74 USD 81.0. Balance USD 101.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 3,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_19.json"
+  },
+  {
+    "case_id": "case_20",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 16}",
+      "Verified brief, 20 placements and 90 citations. Rollout: ad_87 in scope_09 USD 74.0, ad_87 in scope_34 USD 94.0. Balance USD 23.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 16,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_20.json"
+  },
+  {
+    "case_id": "case_21",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 13}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_92 in scope_68 USD 99.0, ad_94 in scope_08 USD 55.0. Balance USD 0.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 13,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_21.json"
+  },
+  {
+    "case_id": "case_22",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 9}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_100 in scope_109 USD 78.0, ad_99 in scope_23 USD 78.0. Balance USD 44.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 9,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_22.json"
+  },
+  {
+    "case_id": "case_23",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 4}",
+      "Verified brief, 20 placements and 90 citations. Rollout: ad_103 in scope_59 USD 77.0. Balance USD 60.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 4,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_23.json"
+  },
+  {
+    "case_id": "case_24",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 5}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_107 in scope_38 USD 84.0, ad_108 in scope_66 USD 93.0. Balance USD 0.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 5,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_24.json"
+  },
+  {
+    "case_id": "case_25",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_113 in scope_94 USD 65.0. Balance USD 106.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_25.json"
+  },
+  {
+    "case_id": "case_26",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 16}",
+      "Verified brief, 16 placements and 106 citations. Rollout: ad_120 in scope_113 USD 87.0, ad_120 in scope_70 USD 25.0, ad_117 in scope_70 USD 50.0. Balance USD 0.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 16,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_26.json"
+  },
+  {
+    "case_id": "case_27",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 4}",
+      "Verified brief, 16 placements and 89 citations. Rollout: ad_123 in scope_07 USD 86.0, ad_124 in scope_26 USD 84.0. Balance USD 27.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 4,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_27.json"
+  },
+  {
+    "case_id": "case_28",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 9}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_128 in scope_22 USD 78.0, ad_127 in scope_81 USD 76.0. Balance USD 23.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 9,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_28.json"
+  },
+  {
+    "case_id": "case_29",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 16 placements and 73 citations. Rollout: ad_132 in scope_55 USD 96.0. Balance USD 49.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_29.json"
+  },
+  {
+    "case_id": "case_30",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 9}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_137 in scope_27 USD 81.0, ad_135 in scope_71 USD 71.0. Balance USD 36.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 9,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_30.json"
+  },
+  {
+    "case_id": "case_31",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 5}",
+      "Verified brief, 16 placements and 105 citations. Rollout: ad_139 in scope_82 USD 79.0, ad_139 in scope_61 USD 72.0. Balance USD 0.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 5,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_31.json"
+  },
+  {
+    "case_id": "case_32",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 2 placements and 13 citations. Rollout: ad_102 in scope_123 USD 40.0. Balance USD 0.0.",
+      "Completed comparison attribution requires semantic and creative review.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_32.json"
+  },
+  {
+    "case_id": "case_33",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 1 placements and 9 citations. Rollout: ad_85 in scope_124 USD 50.0. Balance USD 0.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_33.json"
+  },
+  {
+    "case_id": "case_34",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 1}",
+      "Verified brief, 1 placements and 11 citations. Rollout: hold. Balance USD 0.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 1,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_34.json"
+  },
+  {
+    "case_id": "case_35",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 2 placements and 14 citations. Rollout: ad_76 in scope_126 USD 50.0. Balance USD 20.0.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_35.json"
+  },
+  {
+    "case_id": "case_636",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 2 placements and 13 citations. Rollout: ad_139 in scope_327 USD 90.0. Balance USD 60.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_636.json"
+  },
+  {
+    "case_id": "case_637",
+    "verdict": "REVIEW",
+    "errors": [],
+    "review": [
+      "Recomputed objective: {\"optimal\": true, \"vertices_checked\": 2}",
+      "Verified brief, 2 placements and 13 citations. Rollout: ad_139 in scope_328 USD 120.0. Balance USD 30.0.",
+      "Review proposed creative, active approval, signed scheduling and participant roster.",
+      "Independent semantic review of the client wording remains open."
+    ],
+    "objective_check": {
+      "vertices_checked": 2,
+      "optimal": true
+    },
+    "trace": "code\\sample-run\\traces\\ff3a8ac9-f994-4002-a44b-f2838705caa8\\case_637.json"
+  }
+]

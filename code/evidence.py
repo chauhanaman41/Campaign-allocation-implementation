@@ -3,6 +3,7 @@ from pathlib import Path
 from contextlib import closing
 import sqlite3
 import re
+from collections import defaultdict
 
 TABLES = ("ads", "case_scopes", "delivery_report", "outcome_reports", "secondary_reports", "ad_limits", "ab_tests", "video_segment_metrics")
 
@@ -14,6 +15,14 @@ class Evidence:
             with closing(sqlite3.connect((self.root / (table + ".sqlite")).as_uri() + "?mode=ro", uri=True)) as con:
                 con.row_factory = sqlite3.Row
                 self.tables[table] = [dict(r) for r in con.execute('SELECT * FROM "' + table + '"')]
+        self.index = {}
+        for table in TABLES:
+            field = {"ads":"campaign_id","case_scopes":"case_id","delivery_report":"scope_id","ad_limits":"scope_id"}.get(table,"delivery_id")
+            groups = defaultdict(list)
+            for row in self.tables[table]:
+                groups[row[field]].append(row)
+            self.index[table] = groups
+        self.delivery = {d["delivery_id"]:d for d in self.tables["delivery_report"]}
         self.ads = {r["ad_id"]: r for r in self.tables["ads"]}
         self.scopes = {r["scope_id"]: r for r in self.tables["case_scopes"]}
         self.briefs = {}
@@ -25,24 +34,25 @@ class Evidence:
 
     def retrieve(self, request):
         cutoff = request["as_of"]
-        scopes = [s for s in self.scopes.values() if s["case_id"] == request["case_id"]]
+        scopes = list(self.index["case_scopes"].get(request["case_id"], ()))
         ids = {s["scope_id"] for s in scopes}
         named = set(re.findall(r"delivery_\d+", request["question"]))
-        deliveries = [d for d in self.tables["delivery_report"] if
+        local = {d["delivery_id"] for sid in ids for d in self.index["delivery_report"].get(sid, ())}
+        deliveries = [d for d in (self.delivery[k] for k in sorted((local | named) & self.delivery.keys())) if
                       (d["scope_id"] in ids or d["delivery_id"] in named)
                       and d["delivery_date"] <= cutoff
                       and self.ads[d["ad_id"]]["campaign_id"] == request["campaign_id"]]
         dids = {d["delivery_id"] for d in deliveries}
         ads = {d["ad_id"] for d in deliveries}
-        peer_ads = [a for a in self.ads.values() if a["campaign_id"] == request["campaign_id"] and a["ad_source"] == "peer"]
+        peer_ads = [a for a in self.index["ads"][request["campaign_id"]] if a["ad_source"] == "peer"]
         ads.update(a["ad_id"] for a in peer_ads)
         evidence = {"request": request, "brief": self.briefs[request["campaign_id"]],
                     "case_scopes": scopes, "delivery_report": deliveries,
                     "reference_scopes": [self.scopes[d["scope_id"]] for d in deliveries if d["scope_id"] not in ids],
                     "ads": [self.ads[a] for a in sorted(ads)]}
         for table in ("outcome_reports", "secondary_reports", "ab_tests", "video_segment_metrics"):
-            evidence[table] = [r for r in self.tables[table] if r["delivery_id"] in dids and r["reported_on"] <= cutoff]
-        evidence["ad_limits"] = [r for r in self.tables["ad_limits"] if r["scope_id"] in ids and r["reported_on"] <= cutoff]
+            evidence[table] = [r for did in sorted(dids) for r in self.index[table].get(did, ()) if r["reported_on"] <= cutoff]
+        evidence["ad_limits"] = [r for sid in sorted(ids) for r in self.index["ad_limits"].get(sid, ()) if r["reported_on"] <= cutoff]
         evidence["tool_event"] = {"tool": "retrieve_case", "case_id": request["case_id"], "cutoff": cutoff,
                                  "counts": {k: len(v) for k, v in evidence.items() if isinstance(v, list)}}
         return evidence
@@ -69,4 +79,3 @@ def active_limit(rows, cutoff):
     if len(selected) != 1:
         raise ValueError("Ambiguous active clearance")
     return selected[0]
-

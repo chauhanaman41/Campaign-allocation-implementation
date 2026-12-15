@@ -2,6 +2,7 @@ import csv
 from fractions import Fraction
 import importlib.util
 import json
+import os
 from pathlib import Path
 import sys
 import tempfile
@@ -11,7 +12,15 @@ from contracts import read_requests
 from evidence import Evidence
 from planner import plan_case
 
-DATA=Path(__file__).resolve().parents[2]/"dataset"
+def _resolve_dataset():
+    if env := os.environ.get("DATASET_DIR"):
+        return Path(env)
+    for base in (Path(__file__).resolve().parents[2], Path(__file__).resolve().parents[1], Path.cwd()):
+        if (base / "dataset").is_dir():
+            return base / "dataset"
+    return Path(__file__).resolve().parents[2] / "dataset"
+
+DATA=_resolve_dataset()
 
 class PipelineTests(unittest.TestCase):
     @classmethod
@@ -172,8 +181,14 @@ class PipelineTests(unittest.TestCase):
             row,_=plan_case(r,self.tools)
             er=expected[r["case_id"]]
             self.assertEqual(row["unallocated_budget_usd"],float(er["unallocated_budget_usd"]),r["case_id"])
-            self.assertEqual(bool(row["creative_recommendations_json"]),bool(json.loads(er["creative_recommendations_json"])),r["case_id"])
-            self.assertEqual(bool(row["comparisons_json"]),bool(json.loads(er["comparisons_json"])),r["case_id"])
+            def allocation_key(items):
+                return sorted((x["scope"]["scope_id"],x["ad_variant_id"],x["allocation_usd"]) for x in items)
+            self.assertEqual(allocation_key(row["allocations_json"]),allocation_key(json.loads(er["allocations_json"])),r["case_id"])
+            # Extra grounded recommendations are permitted. Every required type must remain.
+            for field in ("creative_recommendations_json","comparisons_json"):
+                if json.loads(er[field]):self.assertTrue(row[field],r["case_id"])
+            for rec in row["creative_recommendations_json"]:
+                self.assertTrue(rec["reference"],r["case_id"])
         row636,_=plan_case(next(x for x in cases if x["case_id"]=="case_636"),self.tools)
         row637,_=plan_case(next(x for x in cases if x["case_id"]=="case_637"),self.tools)
         self.assertEqual(row636["comparisons_json"][0]["estimated_cost_usd"],50)
@@ -228,5 +243,77 @@ class PipelineTests(unittest.TestCase):
             verdict=json.loads((root/"evaluation"/"verdicts.json").read_text())[0]
             self.assertTrue(any("live-mode report not cited" in s for s in verdict["errors"]))
 
-if __name__=="__main__":unittest.main()
+    def test_settled_zero_trigger_distinguishes_zero_from_pending(self):
+        row55,_=self.plan("case_55")
+        row83,_=self.plan("case_83")
+        self.assertTrue(any(c.get("status")=="proposed" for c in row55["comparisons_json"]))
+        self.assertFalse(any(c.get("status")=="proposed" for c in row83["comparisons_json"]))
 
+
+    def test_pricing_is_dynamic_and_future_terms_are_excluded(self):
+        r=dict(self.requests["case_36"])
+        r["question"]=r["question"].replace("$25 for","$55 for")
+        row,_=plan_case(r,self.tools)
+        self.assertEqual(row["allocations_json"][0]["ad_variant_id"],"ad_11")
+        r["question"]=r["question"].replace("2026-12-15","2027-12-15")
+        self.assertFalse(plan_case(r,self.tools)[0]["allocations_json"])
+
+    def test_shared_enrollment_delays_both_arms(self):
+        from scheduling import schedule
+        r=self.requests["case_50"]
+        quote=next(x["reason"] for x in self.tools.retrieve(r)["ad_limits"] if "day zero" in x["reason"])
+        slot=schedule(r,[quote.replace("assigned per arm per day","assigned in total per day")],5100)[0]
+        self.assertEqual(slot["result_date"],"2026-02-01")
+        self.assertFalse(slot["fits_deadline"])
+
+    def test_open_cost_target_does_not_force_inefficient_spend(self):
+        from allocator import solve
+        options=[{"ad_id":str(i),"scope_id":"x","scope_cap":12000,"cap":6000,"yield":Fraction(1,cost),"blocks":[]} for i,cost in enumerate((5,50))]
+        r={"objective":"cost_per_outcome","budget_usd":"120"}
+        features={"fixed":False,"bundles":False,"shared":None}
+        best,_=solve(options,r,features)
+        self.assertEqual(best,[(options[0],6000)])
+        best,_=solve(options,r,dict(features,commit=True))
+        self.assertEqual(sum(x for c,x in best),12000)
+
+    def test_account_exposures_and_units(self):
+        from metrics import projected_account_rate,secondary_value
+        a={"spend":100,"n":15,"d":100}
+        b={"spend":100,"n":5,"d":100}
+        self.assertEqual(projected_account_rate([(a,9000),(b,1000)]),14)
+        self.assertEqual(projected_account_rate([(a,5000),(b,5000)]),10)
+        self.assertEqual(secondary_value(60,12,"USD_per_event"),5)
+        self.assertIsNone(secondary_value(60,0,"USD_per_event"))
+
+    def test_missing_brief_and_mutated_funnel(self):
+        from main import run
+        from evaluation.main import evaluate
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            req=root/"request.csv"
+            r=self.requests["case_164"]
+            with req.open("w",encoding="utf8",newline="") as f:
+                w=csv.DictWriter(f,fieldnames=list(r))
+                w.writeheader()
+                w.writerow(r)
+            out=root/"out.csv"
+            m=run(DATA,out,root,str(req))
+            trace=root/m["trace_directory"]/(r["case_id"]+".json")
+            data=json.loads(trace.read_text(encoding="utf8"))
+            del data["evidence"]["brief"]
+            trace.write_text(json.dumps(data),encoding="utf8")
+            with out.open(encoding="utf8",newline="") as f:
+                row=next(csv.DictReader(f))
+            metrics=json.loads(row["decision_metrics_json"])
+            metrics[0]["funnel"][0]["clicks"]+=1
+            row["decision_metrics_json"]=json.dumps(metrics)
+            with out.open("w",encoding="utf8",newline="") as f:
+                w=csv.DictWriter(f,fieldnames=list(row),lineterminator="\n")
+                w.writeheader()
+                w.writerow(row)
+            self.assertEqual(evaluate(DATA,out,root,root),{"FAIL":1})
+            errors=json.loads((root/"verdicts.json").read_text())[0]["errors"]
+            self.assertTrue(any("brief" in x for x in errors))
+            self.assertTrue(any("Funnel" in x for x in errors))
+
+if __name__=="__main__":unittest.main()

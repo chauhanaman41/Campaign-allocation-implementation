@@ -54,30 +54,39 @@ def analyze_references(evidence, metrics):
                 a, b = m[stream], target[stream]
                 if not a or not b:
                     reasons.append(stream + " has no matching metric stream")
+                elif stream=="secondary" and a.get("window_days")!=b.get("window_days"):
+                    reasons.append("secondary review window differs")
                 elif a.get("measurement_definition") != b.get("measurement_definition"):
                     reasons.append(stream + " measurement definition differs")
             if d["delivery_date"] != td["delivery_date"]:
                 reasons.append("delivery period differs")
+            if any(x[k] is None for x in (m,target) for k in ("q","rate")):
+                reasons.append("unresolved measurement")
             compatibility.append({
                 "target_delivery_id": td["delivery_id"],
-                "transport_supported": False,
+                "transport_supported": not reasons,
                 "differences": reasons,
-                "review_needed": not reasons,
+                "review_needed": bool(reasons),
             })
         finding = "Reference evidence is descriptive. "
         if m["q"] is None:
             finding += "The requested qualifying outcome is not settled or not measured by a compatible report. "
         else:
             finding += f"It records {m['q']} qualifying outcomes on USD {d['spend_usd']} spend, USD {shown(m['cost'])} per outcome. "
-        finding += f"The secondary audit is {m['n']}/{m['d']} ({shown(m['rate'])}%), limit pass={m['ok']}. "
-        finding += "Differences below prevent treating this reference as a transferable target without further evidence; it does not authorize rollout spend."
+        if m["rate"] is None:
+            finding += "No compatible settled secondary rate is available. Compliance is unresolved. "
+        else:
+            finding += f"The secondary audit is {m['n']}/{m['d']} ({shown(m['rate'])}%), limit pass={m['ok']}. "
+        finding += ("Use only for the matching cohorts identified below. " if any(c["transport_supported"] for c in compatibility)
+                    else "The reference lacks a matching measured cohort. ")
+        finding += "Reference performance cannot authorize rollout spend."
         reports.append({
             "status": "reference_review",
             "comparison_id": None,
             "reference_delivery_id": did,
             "arms": [did] + [t["delivery"]["delivery_id"] for t in targets],
             "varied": sorted({v for c in compatibility for v in c["differences"]}),
-            "held_fixed": ["requested qualifying event and secondary metric used for comparison"],
+            "held_fixed": ["same requested event and secondary definitions required for comparability"],
             "finding": finding,
             "compatibility": compatibility,
         })

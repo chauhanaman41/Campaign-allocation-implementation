@@ -1,6 +1,6 @@
 # Campaign allocation agent and independent evaluator
 
-**Design proposal for release `44cc3a7`.** The four files under [code/](code/) are empty starters. The numbers below describe the supplied inputs and worked calculations. They are not measurements of a running system.
+**Implementation and verification guide for release `44cc3a7`.** The architecture remains a read-only evidence agent with a deterministic allocator, cached multimodal observations and an independent evaluator. See [measured results](code/evaluation/benchmarks.md) for current coverage and caveats. Worked examples explain the policy and are never lookup keys for runtime decisions.
 
 [Evidence](#1-compile-the-request-and-retrieve-evidence) · [Metrics and creative](#2-decide-what-the-evidence-establishes) · [Allocation](#3-allocate-against-the-actual-buying-terms) · [Alternatives and tests](#4-explain-the-decision-and-price-the-next-test) · [Output](#5-render-the-published-contract) · [Evaluation](#6-evaluate-the-whole-agent-independently) · [Architecture choices](#7-what-to-keep-from-the-14-proposed-architectures) · [Build sequence](#8-build-sequence-and-release-criteria)
 
@@ -55,6 +55,10 @@ request + brief → retrieve visible facts → compile decision rules
 raw inputs + scored trace + emitted CSV → independent evaluator
 ```
 
+### Agent tools and boundaries
+
+The CLI calls `main.run` and `planner.plan_case`. Evidence.retrieve reads indexed SQLite records and the full campaign brief. Metric tools resolve revisions and funnel stages. CreativeIndex checks asset hashes and context, then inspection_validation applies signed rules. Comparisons reconstruct arms, allocator.solve enumerates bookings and scheduling prices future slots. The independent CLI reopens the original release. The default replay uses no network. Optional Gemini Flash-Lite inspects the originals, with Flash available for disputed readings. Retain the actual model version, prompt, usage and source context. For review, decode original-time frames using FFmpeg and measure audio with volumedetect. A quiet track alone cannot establish speech content. The frozen observation file stores visual facts by asset SHA-256 and original milliseconds, with no funded decisions. Treat missing evidence as unresolved.
+
 ### Choose inspections by their effect on the decision
 
 Always inspect the evidence needed to answer an explicit question, reconstruct a completed comparison or approve a funded placement. For other expensive checks, use the allocator itself to decide what to inspect next. This is possible because each case has very few candidates.
@@ -99,6 +103,12 @@ Use a typed `CaseSpec` containing the event and counting unit, objective, cutoff
 4. Keep one spend record per delivery. Join resolved streams to it and aggregate only disjoint, compatible cohorts. Keep segments and comparison membership as separate collections to prevent multiplication of spend or outcomes. Compute pooled costs and rates as ratios of sums. Local approval checks still apply at their stated level.
 
 ## 2. Decide what the evidence establishes
+
+### Funnel and units
+
+For each delivery trace impressions, clicks, interactions, video starts, intermediate event reports and the qualifying outcome. Cite the latest visible intermediate report per event, preserve pending counts and calculate click-through only with a positive impression count. Do not infer a nested conversion path between unrelated cohorts. Use intermediate performance to explain discrepancies while optimizing on the signed outcome.
+
+All supplied secondary columns are percentage thresholds. A future dollar-per-download limit uses eligible spend divided by matching downloads without multiplying by 100. A count limit uses its count directly. Require explicit units and sources before extending the CSV adapter. Unknown units and zero denominators cannot establish a pass.
 
 ### Metric states and bounds
 
@@ -158,7 +168,13 @@ Let `S` be comparable historical spend, `Q` settled qualifying outcomes, `P` the
 | Full-budget contribution alternatives | Ten requests specify `floor(P × Q / S) × (v − i) − P`. Use each current signed contribution and the request incentive once. Choose at most one positive feasible alternative. Zero spend wins over nonpositive net value. |
 | Explicit packages or bundles | Use the signed quantities, prices, overlapping options and rate denominators directly. Respect all specified aggregation levels. Never prorate these options. |
 
-A missing unit value or nonpositive spend cannot support a per-dollar extrapolation. Preserve meaningful historical counts separately. Only floor predictions when directed. For ordinary divisible buys, use the following documented policy where the request leaves the amount open. Fund supported, productive opportunities within current limits, giving priority to the client's objective. For cost minimization, maximize supported spend first, then maximize qualifying yield for that spend. This prevents a tiny purchase from winning on ratio alone. It assumes stable relative efficiency within the approved limits. Report it as a planning assumption, and avoid claiming a measured response curve.
+Supported spend requires an eligible client placement, a positive historical spend, settled qualifying events, every applicable local audit passed or a signed worst-case authorization, and current clearance and capacity. Minimum evidence means at least one qualifying event and any higher signed minimum. A productive dollar has positive projected qualifying yield, or positive incremental net contribution for a value objective. Floors on forecasts apply only where directed.
+
+For an open-ended cost objective, minimize blended cost over positive feasible spend. Under constant yield, the highest yield wins. Fill tied highest-yield capacity to avoid an arbitrary tiny buy. If one ad costs $5 per outcome with $60 of room and the next costs $50, spend $60 and retain $60 of a $120 ceiling. Funding both would raise blended cost to $9.09. If the client instead requests a split, named market coverage or use of all eligible room, satisfy that commitment first and maximize yield within it. The parser uses rollout wording and market names as proxies. Review ambiguous references to multiple markets. For maximum outcomes or contribution, maximize that forecast directly.
+
+For a divisible account percentage, project numerator and denominator separately. For each proposed spend x and history (S,N,D), add xN/S and xD/S. Check 100 times the summed numerator against the limit times the summed denominator. With equal denominator yield per dollar a 90/10 split across 15% and 5% gives 14%. Keep any local restrictions. If exposure cannot be projected, hold for review. This release supplies signed projected counts for its aggregate booking menus. Use those exact legs. The divisible projection is a diagnostic here. A new account-only divisible mandate would require adding that linear inequality to the search and verifying integer-cent boundaries before authorizing spend.
+
+
 
 ### Feasibility and search
 
@@ -216,6 +232,10 @@ Compute a switch point only when the inputs justify it. Re-solve at the boundary
 
 ### Proposed comparisons use the post-rollout balance
 
+Run a short creative pass for each funded placement and its strongest measured same-scope rival. Cite the actual wording or served cue. Keep the delivered package unless evidence supports an edit. Treat a late demo or higher segment click rate as a test lead only. State which completed arms enter the rollout and how current clearance and outcomes constrain that choice.
+
+Propose an unprompted randomized test when isolating a bundled treatment or a more efficient rival that missed the guardrail could change the choice. Hold the remaining factors fixed and require improvement on the primary with the secondary inside its limit after settlement. Defer tests for missing approvals and wait for a pending audit when it alone resolves the decision. Explicit prohibitions and conditional triggers take precedence.
+
 Follow the requested trigger. Twenty questions condition a creative test on a settled zero. In `case_55` the final qualifying count is zero. In `case_83` it is still pending at cutoff. A dashboard placeholder cannot fire the trigger. An unapproved test cannot consume rollout money.
 
 For a requested experiment, describe the actual control, one change, randomized assignment unit, audience, placement, offer, destination, CTA, equal exposure terms where applicable, and review window. Keep every non-varied factor fixed. State a switch rule on both metrics after settlement and the action for a tie or inconclusive result. Preserve any required creative cue.
@@ -225,9 +245,11 @@ For a requested experiment, describe the actual control, one change, randomized 
 - **Time.** With day-zero starts and parallel arms, use `start + max(ceil(required / daily_rate) per arm) + review_days`. Respect stated start restrictions, separate reporting delays and inclusive deadlines. Distinguish the booking deadline from the requested result date.
 - **Finding.** Report a requested design even when it fails feasibility. Identify the shortage, missed date or missing approval and the smallest supported remedy. A price can fit while enrollment fails.
 
-In `case_50`, `ad-limit_10` clears $47 for New York. Chicago can use $68. The other New York option fails at 8/56 against 12%. From $166 the balance is $51. The test costs $22 × 2 + $6 = $50. The 15 participants per arm fit the 34 available and take one day at 18 per day. January 28 plus one delivery day and two review days reaches January 31, the requested result date. **Report $51 unallocated** and $1 of test headroom. The January 30 booking deadline does not replace the January 31 result deadline.
+In `case_50`, `ad-limit_10` clears $47 for New York. Chicago can use $68. The other New York option fails at 8/56 against 12%. From $166 the balance is $51. The test costs $22 × 2 + $6 = $50. The signed note explicitly says “18 assigned per arm per day”. Each arm needs 15 of its 34 available recipients. Both finish in one day. A shared rate of 18 total would take two days for 30 people and miss the deadline on February 1. January 28 plus one delivery day and two review days reaches January 31, the requested result date. **Report $51 unallocated** and $1 of test headroom. The January 30 booking deadline does not replace the January 31 result deadline.
 
 ## 5. Render the published contract
+
+Every rationale must identify the qualifying event, objective, secondary metric, direction and limit, including full holds. Show the funded amount, exclusions, remaining balance and decision-changing evidence.
 
 Use one writer for the **eight columns** in [dataset/output.csv](dataset/output.csv), in this order.
 
@@ -249,6 +271,8 @@ For priced proposals include `estimated_cost_usd`, `available_for_test_usd` and 
 
 ## 6. Evaluate the whole agent independently
 
+Reopen the raw tables with independent SQL, verify the exact retrieved brief text against its campaign ID, and reconstruct prices, audit bounds, enrollment rates and menu options with a separate clause parser. Compare the emitted CSV with per-row digests and re-enumerate feasible vertices or discrete choices. Compare paired plans by actual placement attributes, never opaque scope IDs. The visual validator and frozen observations are shared, so checks of identity and timestamps cannot independently certify interpretation. Refer disputed visual cues, unsupported prose and unresolved causal claims to review. Report numerical certificates separately from semantic verdicts.
+
 Implement the evaluator alongside the first working agent slice. Give it the raw release, run manifest, per-case traces and parsed output. It may share the published schema and raw input readers. Give it independent queries, arithmetic and decision checks. It must not accept the planner's filtered candidate list, rule extraction, evidence IDs or “passed” flags as truth.
 
 ### Evidence, reasoning and decision checks
@@ -259,7 +283,7 @@ Implement the evaluator alongside the first working agent slice. Give it the raw
 | Reasoning | Recompute metrics from counts and spend. Re-read decisive clauses, compare assignment and media evidence, reproduce price, inventory and dates. Map each requested deliverable to an output field. | Arithmetic is right for the wrong event, a required test was skipped, or the explanation credits an isolated element without support. |
 | Decision | Reconcile cents and enforce the entire rule set on the emitted plan. Independently enumerate discrete choices. Check divisible allocations for feasible unused capacity and improving exchanges, using an independent exact solver for coupled cases. | An eligible but weaker option won, a bundle was split, a cheaper valid alternative was overlooked, or a zero-spend policy passed all safety checks. |
 
-For ordinary divisible cases, verify that no lower-ranked line receives spend while a better line can accept a legal transfer, and that no supported additional spend is left idle. Under crossing constraints, checking one transfer is insufficient. Compare to an independently optimized objective. Treat tied optima as equivalent unless the client specifies a preference.
+For ordinary divisible cases, verify that no lower-ranked line receives spend while a better line can accept a legal transfer, and that idle capacity cannot improve the selected objective under the requested coverage. Under crossing constraints, checking one transfer is insufficient. Compare to an independently optimized objective. Treat tied optima as equivalent unless the client specifies a preference.
 
 For semantic claims, require an inspectable source span, image region or playback interval and review the underlying evidence independently of the generator's description. Record disagreements and unresolved observations. Matching a hash or timestamp establishes identity or location only. An unresolved decisive visual claim cannot receive an automatic pass.
 

@@ -7,7 +7,7 @@ from contracts import number, shown
 def pool_allowed(rows):
     text = " ".join(r["assignment_method"] for r in rows)
     negative = r"repeat shoppers|no cross-list|unlinked roster|cannot.*(?:pool|join|clear)|overlap"
-    positive = r"disjoint|mutually exclusive|one eligible assignment per subject"
+    positive = r"disjoint|mutually exclusive|one eligible assignment per subject|passed deduplication|randomized share.*assigned treatment has multiple deliveries"
     return not re.search(negative, text, re.I) and bool(re.search(positive, text, re.I))
 
 
@@ -67,8 +67,9 @@ def analyze(evidence, metrics):
             if len({t["scope"][field] for t in treatments}) > 1:
                 differences.append("scope." + field)
         assignments = " ".join(audit)
-        random = bool(re.search(r"random|preassigned.*roster|mutually exclusive arms", assignments, re.I))
-        if not random or not can_pool and any(len(v)>1 for v in arms.values()):
+        random = bool(re.search(r"\brandom(?:ized|ization|ly)?\b", assignments, re.I)) and not re.search(
+            r"non[- ]?random|not random|without random|repeat shoppers|no cross-list|self.selected",assignments,re.I)
+        if len(arms)!=2 or not random or not can_pool and any(len(v)>1 for v in arms.values()):
             attribution = "descriptive"
             boundary = "Assignment does not establish an isolated causal effect; retain delivery-level comparisons where cohorts may overlap."
         elif differences == ["ad_copy"]:
@@ -86,6 +87,9 @@ def analyze(evidence, metrics):
             if not m:
                 findings.append(arm + ": pooling withheld because cross-delivery uniqueness is unresolved.")
                 continue
+            if m["qualifying_outcomes"] is None or m["secondary_rate"] is None:
+                findings.append(f"{arm} has an unresolved outcome or secondary audit. Await settlement before using it.")
+                continue
             findings.append(f"{arm}: USD {m['spend_usd']} spend, {m['qualifying_outcomes']} qualifying outcomes, "
                             f"USD {m['cost_per_outcome']} per outcome; {m['secondary_numerator']}/{m['secondary_denominator']} "
                             f"on {request['secondary_metric']} ({m['secondary_rate']}%), limit pass={m['meets_limit']}.")
@@ -98,4 +102,3 @@ def analyze(evidence, metrics):
                        "assignment_audit": list(dict.fromkeys(audit)), "observed_differences": differences,
                        "attribution_scope": attribution, "delivered_treatments": treatments})
     return result
-

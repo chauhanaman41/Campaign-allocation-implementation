@@ -28,6 +28,8 @@ class CreativeIndex:
             raise ValueError("Incomplete creative inspection")
         if entry.get("uncertain") and entry["approved"]:
             raise ValueError("Uncertain inspection cannot authorize spend")
+        if entry.get("material") != material:
+            raise ValueError("Inspection material differs from verified context")
         return validate(entry)
 
     @staticmethod
@@ -48,4 +50,3 @@ class CreativeIndex:
                 "context_sha256": hashlib.sha256(json.dumps(material, sort_keys=True, ensure_ascii=False).encode()).hexdigest(),
                 "asset_hashes": {a: hashlib.sha256(p.read_bytes()).hexdigest() for a,p in paths.items()},
                 "material": material}
-

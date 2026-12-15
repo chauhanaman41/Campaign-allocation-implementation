@@ -1,22 +1,28 @@
-log.txt
-output.csv
-code.zip
-chat_transcript.zip
-agent-trace.zip
-agent-trace/
-submission-stage/
-code/run/
-code/sample-run/
-code/sample-evaluation/
-code/sample-output.csv
-code/model_cache/
-code/model_usage.jsonl
-code/creative_inspections.json
-code/creative_inspections.errors.json
-code/evaluation/verdicts.json
-__pycache__/
-*.pyc
+# Credentials & local environments
 .env
+.env.*
 .secrets/
 .venv/
+
+# Python caches, test artifacts & OS files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Submission archives, dev transcript logs & agent session traces
+/log.txt
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/chat_transcript/
+/submission-stage/
+
+# Heavy raw run traces & empty inspection error log
+/code/run/
+/code/sample-run/
+/code/creative_inspections.errors.json
 

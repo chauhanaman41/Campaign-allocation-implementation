@@ -22,6 +22,8 @@ def summarize(records, request_count):
     totals["total_tokens"] = totals["input_tokens"] + totals["output_tokens"]
     totals["average_tokens_per_request"] = totals["total_tokens"] / request_count if request_count else 0
     totals["estimated_cost_per_request_usd"] = totals["estimated_cost_usd"] / request_count if request_count else 0
+    totals["completed_calls"]=totals["model_calls"]-totals["unknown_usage_calls"]
+    totals["rejected_calls"]=sum(r.get("status")=="rejected_unbilled" for r in unique.values())
     return {**totals, "models": breakdown, "attribution": "Original generation attempts from the configured preprocessing ledger plus consumed inspections, including cache construction, pilot replacements and retries; deduplicated by call ID."}
 
 
@@ -33,15 +35,20 @@ def report(manifest):
              "|---|---|---:|---:|---:|---:|"]
     for m in usage["models"]:
         lines.append(f"| {m['provider']} | {m['model']} | {m['model_calls']} | {m['input_tokens']} | {m['output_tokens']} | {m['estimated_cost_usd']:.8f} |")
-    lines.extend(["", f"Total generation calls: {usage['model_calls']}. Total tokens: {usage['total_tokens']}.",
+    lines.extend(["", f"Generation attempts excluding rejected calls: {usage['model_calls']}. Completed: {usage['completed_calls']}. Rejected: {usage['rejected_calls']}. Total tokens: {usage['total_tokens']}.",
                   f"Average tokens per request: {usage['average_tokens_per_request']:.4f}.",
                   f"Estimated total cost: USD {usage['estimated_cost_usd']:.8f}.",
                   f"Estimated cost per request: USD {usage['estimated_cost_per_request_usd']:.8f}.", "",
-                  "Output tokens include reported thinking tokens. Rates and original usageMetadata are preserved in consumed_model_calls.json.",
+                  "Output tokens include reported thinking tokens. Rates and original usageMetadata are preserved in run/preprocessing_model_calls.json.",
                   "Deterministic planning and evaluation make no generation calls. Token-count preflights are excluded from generation call totals.",
                   "This report attributes preprocessing costs even when the run uses cached results; it does not claim these were newly billed during replay.",
                   f"Calls without reported usage: {usage['unknown_usage_calls']}; their retained budget reservations total USD {usage['unresolved_reservations_usd']:.8f}.",
                   "Unknown failed-call billing is not reported as zero: token/cost totals above include only provider-reported usage and are incomplete when unknown calls exist. Reservations are conservative application estimates, not charges.",
                   "Pilot replacements and failed preprocessing attempts are included when a ledger is supplied. Coding-assistant usage is outside the scored runtime and unavailable here.",
                   "Prices are estimates, not invoice totals. See https://aistudio.google.com/docs/pricing.", ""])
+    used=manifest.get("consumed_usage")
+    if used:
+        lines.extend(["## Replay and attribution","",
+                      f"The replay made zero live generation calls. The inspection observations it used trace back to {used['completed_calls']} completed calls, {used['total_tokens']} tokens and USD {used['estimated_cost_usd']:.8f} in estimated costs.",
+                      "This is a subset of the historical preprocessing totals above. Do not add the two estimates.",""])
     return "\n".join(lines)
